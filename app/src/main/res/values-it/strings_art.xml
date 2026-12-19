@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The words drawn on the desk's screens, and what a screen reader reads out for them, in Italian.
+  Notes for the choices are beside the strings. Room for each line is given in values/strings_art.xml.
+-->
+<resources>
+
+    <!-- ===== Times and dates, shared by every screen ===== -->
+
+    <string name="time_am">AM</string>
+    <string name="time_pm">PM</string>
+    <string name="time_tiny_am">%1$sa</string>
+    <string name="time_tiny_pm">%1$sp</string>
+    <string name="time_today">Oggi</string>
+    <string name="time_tomorrow">Domani</string>
+    <string name="time_yesterday">Ieri</string>
+    <string name="time_date_range">%1$s – %2$s</string>
+    <plurals name="time_span_min">
+        <item quantity="one">%1$d min</item>
+        <item quantity="many">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="time_span_h">
+        <item quantity="one">%1$d h</item>
+        <item quantity="many">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <string name="time_span_h_min">%1$d h %2$d min</string>
+    <string name="time_in">tra %1$s</string>
+
+    <!-- ===== Calendar words shared by Glance, Up next, Today, Week, Month and Work day ===== -->
+
+    <string name="cal_not_allowed_title">Accesso al calendario negato</string>
+    <string name="cal_not_allowed_line">Tocca qui per dare a Desk l’accesso ai calendari</string>
+    <string name="cal_not_allowed_short">Accesso al calendario negato. Tocca qui per consentirlo.</string>
+    <string name="cal_nothing_coming_up">Niente in programma</string>
+    <string name="cal_no_title">(Senza titolo)</string>
+    <string name="cal_on_this_phone">Su questo telefono</string>
+    <string name="cal_when_all_day">%1$s · Tutto il giorno</string>
+    <!-- "fino alle" fits the usual case, a time today ("fino alle 15:30"). -->
+    <string name="cal_when_now_until">Ora · fino alle %1$s</string>
+    <string name="cal_when_in">Tra %1$s · %2$s</string>
+    <string name="cal_when_day_time">%1$s · %2$s</string>
+    <string name="cal_day_time">%1$s %2$s</string>
+    <string name="cal_short_today">Oggi</string>
+    <string name="cal_short_tomorrow">Domani</string>
+    <string name="cal_short_tomorrow_at">Domani %1$s</string>
+    <string name="cal_short_now">In corso</string>
+    <string name="cal_said_not_allowed">Accesso al calendario negato. Tocca per consentirlo.</string>
+    <string name="cal_said_not_allowed_short">Accesso al calendario negato.</string>
+    <string name="cal_said_nothing">Niente in programma.</string>
+    <string name="cal_said_event">%1$s: %2$s</string>
+    <string name="cal_said_item">%1$s, %2$s</string>
+
+    <!-- ===== Up next: the next event, large ===== -->
+
+    <string name="upnext_empty_title">Niente in programma</string>
+    <string name="upnext_empty_line">I tuoi calendari sono liberi per le prossime sei settimane</string>
+    <string name="upnext_all_day">Tutto il giorno</string>
+    <string name="upnext_said_all_day">Tutto il giorno: %1$s.</string>
+    <!-- "presso" suits any place name or address, where "a" and "in" would depend on it. -->
+    <string name="upnext_said_event_at">%1$s: %2$s, presso %3$s</string>
+
+    <!-- ===== Today: today's events in a list ===== -->
+
+    <!-- The narrow time column holds about 9 letters: "Tutto il giorno" would be cut short there. -->
+    <string name="today_all_day">Giornata</string>
+    <string name="today_until">Fine %1$s</string>
+    <plurals name="today_more">
+        <item quantity="one">+%1$d altro</item>
+        <item quantity="many">+%1$d altri</item>
+        <item quantity="other">+%1$d altri</item>
+    </plurals>
+    <string name="today_empty_title">Nessun impegno oggi</string>
+    <string name="today_empty_tomorrow">Domani: %1$s</string>
+    <string name="today_empty_none">E nemmeno domani</string>
+    <string name="today_next_all_day">Tutto il giorno · %1$s</string>
+    <string name="today_next_at">%1$s · %2$s</string>
+    <string name="today_tomorrow_label">Domani</string>
+    <string name="today_said_empty">Nessun impegno oggi.</string>
+    <string name="today_said_tomorrow">Domani: %1$s</string>
+    <string name="today_said_done">%1$s, %2$s, concluso</string>
+
+    <!-- ===== Week: the next seven days ===== -->
+
+    <plurals name="week_more">
+        <item quantity="one">+%1$d altro</item>
+        <item quantity="many">+%1$d altri</item>
+        <item quantity="other">+%1$d altri</item>
+    </plurals>
+    <string name="week_said">Settimana, %1$s.</string>
+    <string name="week_said_day">%1$s %2$d: %3$s</string>
+    <string name="week_said_nothing">niente</string>
+
+    <!-- ===== Month ===== -->
+
+    <string name="month_said">%1$s %2$s. Oggi è %3$s.</string>
+    <string name="month_said_next">A seguire: %1$s</string>
+
+    <!-- ===== Work day: the working day in blocks of time ===== -->
+
+    <string name="workday_starts_at">Inizia alle %1$s</string>
+    <plurals name="workday_blocks">
+        <item quantity="one">%1$d blocco</item>
+        <item quantity="many">%1$d blocchi</item>
+        <item quantity="other">%1$d blocchi</item>
+    </plurals>
+    <string name="workday_done">Giornata conclusa</string>
+    <string name="workday_all_of">%1$d di %2$d</string>
+    <string name="workday_progress">%1$s · %2$s</string>
+    <!-- Blocks: "blocco" is masculine. -->
+    <plurals name="workday_done_count">
+        <item quantity="one">%1$d fatto</item>
+        <item quantity="many">%1$d fatti</item>
+        <item quantity="other">%1$d fatti</item>
+    </plurals>
+    <plurals name="workday_to_go_count">
+        <item quantity="one">%1$d da fare</item>
+        <item quantity="many">%1$d da fare</item>
+        <item quantity="other">%1$d da fare</item>
+    </plurals>
+    <string name="workday_ends_at">Fino alle %1$s</string>
+    <string name="workday_left">Ancora %1$s</string>
+    <string name="workday_block_at">%1$s %2$s</string>
+    <string name="workday_all_day">Tutto il giorno</string>
+    <string name="workday_focus_first">Per prima cosa</string>
+    <string name="workday_focus_now">Adesso</string>
+    <string name="workday_focus_day">Giornata lavorativa</string>
+    <string name="workday_free_time">Tempo libero</string>
+    <string name="workday_starts_in">Inizia tra %1$s</string>
+    <string name="workday_next_item">%1$s · %2$s</string>
+    <string name="workday_next_label">Dopo</string>
+    <string name="workday_said_focus">%1$s: %2$s, %3$s.</string>
+    <string name="workday_said_next">Dopo: %1$s.</string>
+    <string name="workday_said_free">libero</string>
+    <string name="workday_said_block">%1$s: %2$s</string>
+    <string name="workday_said_block_done">%1$s: %2$s, concluso</string>
+    <string name="workday_said_block_now">%1$s: %2$s, in corso, %3$s</string>
+
+    <!-- ===== Dial: the clock face with the day in a small window at three ===== -->
+
+    <string name="dial_window">%1$s %2$d</string>
+
+    <!-- ===== World clocks ===== -->
+
+    <string name="world_today">Oggi</string>
+    <string name="world_tomorrow">Domani</string>
+    <string name="world_yesterday">Ieri</string>
+    <string name="world_note">%1$s · %2$s</string>
+    <string name="world_offset_hours">%1$s h</string>
+    <string name="world_empty_title">Nessuna città</string>
+    <string name="world_empty_line">Aggiungine una in Impostazioni</string>
+
+    <!-- ===== Year: the year as dots ===== -->
+
+    <plurals name="year_left">
+        <item quantity="one">Manca %1$d giorno</item>
+        <item quantity="many">Mancano %1$d giorni</item>
+        <item quantity="other">Mancano %1$d giorni</item>
+    </plurals>
+    <!-- "trascorso" agrees with "anno". -->
+    <string name="year_gone">%1$d%% trascorso</string>
+    <string name="year_said">%1$d: %2$s, %3$s.</string>
+    <plurals name="year_said_left">
+        <item quantity="one">manca %1$d giorno</item>
+        <item quantity="many">mancano %1$d giorni</item>
+        <item quantity="other">mancano %1$d giorni</item>
+    </plurals>
+    <!-- No article before the number: "l’8", "l’11" and "l’80" would need one the others don't. -->
+    <plurals name="year_said_gone">
+        <item quantity="one">%1$d per cento trascorso</item>
+        <item quantity="many">%1$d per cento trascorso</item>
+        <item quantity="other">%1$d per cento trascorso</item>
+    </plurals>
+
+    <!-- ===== Countdown: days to go to one date ===== -->
+
+    <string name="countdown_today">Oggi</string>
+    <plurals name="countdown_to_go">
+        <item quantity="one">giorno mancante</item>
+        <item quantity="many">giorni mancanti</item>
+        <item quantity="other">giorni mancanti</item>
+    </plurals>
+    <plurals name="countdown_ago">
+        <item quantity="one">giorno fa</item>
+        <item quantity="many">giorni fa</item>
+        <item quantity="other">giorni fa</item>
+    </plurals>
+    <string name="countdown_said">%1$s, %2$s: %3$s</string>
+    <string name="countdown_said_today">oggi</string>
+    <plurals name="countdown_said_to_go">
+        <item quantity="one">manca %1$d giorno</item>
+        <item quantity="many">mancano %1$d giorni</item>
+        <item quantity="other">mancano %1$d giorni</item>
+    </plurals>
+    <plurals name="countdown_said_ago">
+        <item quantity="one">%1$d giorno fa</item>
+        <item quantity="many">%1$d giorni fa</item>
+        <item quantity="other">%1$d giorni fa</item>
+    </plurals>
+
+    <!-- ===== Weather: the words Italian forecasts use ===== -->
+
+    <string name="weather_sunny">Soleggiato</string>
+    <string name="weather_clear">Sereno</string>
+    <string name="weather_mostly_sunny">Poco nuvoloso</string>
+    <string name="weather_mostly_clear">Quasi sereno</string>
+    <string name="weather_partly_cloudy">Nubi sparse</string>
+    <string name="weather_cloudy">Nuvoloso</string>
+    <string name="weather_fog">Nebbia</string>
+    <string name="weather_drizzle">Pioviggine</string>
+    <string name="weather_freezing_drizzle">Pioviggine gelata</string>
+    <string name="weather_light_rain">Pioggia debole</string>
+    <string name="weather_rain">Pioggia</string>
+    <string name="weather_heavy_rain">Pioggia forte</string>
+    <string name="weather_freezing_rain">Pioggia gelata</string>
+    <string name="weather_light_snow">Neve debole</string>
+    <string name="weather_snow">Neve</string>
+    <string name="weather_heavy_snow">Neve forte</string>
+    <string name="weather_snow_grains">Neve granulosa</string>
+    <string name="weather_showers">Rovesci</string>
+    <string name="weather_heavy_showers">Rovesci forti</string>
+    <string name="weather_snow_showers">Rovesci nevosi</string>
+    <string name="weather_thunderstorms">Temporali</string>
+    <string name="weather_storms_hail">Temporali e grandine</string>
+    <string name="weather_feels_like">Percepita %1$s</string>
+    <string name="weather_high_low">Max %1$s · Min %2$s</string>
+    <string name="glance_high_low">Max %1$s · Min %2$s</string>
+    <string name="weather_tomorrow">Domani</string>
+    <string name="weather_rain_chance">%1$d%%</string>
+    <string name="weather_from">Aggiornato alle %1$s</string>
+    <string name="weather_from_day">Aggiornato %1$s alle %2$s</string>
+    <string name="weather_no_place_title">Da configurare</string>
+    <string name="weather_no_place_line">Tocca qui per scegliere la tua località</string>
+    <string name="weather_waiting_title">Ancora nessuna previsione</string>
+    <string name="weather_waiting_line">Arriva quando il telefono è online</string>
+    <string name="weather_said_no_place">Meteo. Da configurare: tocca per scegliere la tua località.</string>
+    <string name="weather_said_waiting">Meteo a %1$s. Ancora nessuna previsione.</string>
+    <string name="weather_said">Meteo a %1$s: %2$s, %3$s.</string>
+
+    <!-- ===== Moon ===== -->
+
+    <string name="moon_phase_new">Luna nuova</string>
+    <string name="moon_phase_waxing_crescent">Luna crescente</string>
+    <string name="moon_phase_first_quarter">Primo quarto</string>
+    <string name="moon_phase_waxing_gibbous">Gibbosa crescente</string>
+    <string name="moon_phase_full">Luna piena</string>
+    <string name="moon_phase_waning_gibbous">Gibbosa calante</string>
+    <string name="moon_phase_last_quarter">Ultimo quarto</string>
+    <string name="moon_phase_waning_crescent">Luna calante</string>
+    <!-- "illuminata" agrees with "luna". -->
+    <string name="moon_lit">%1$d%% illuminata</string>
+    <!-- No article before the number, as in year_said_gone. -->
+    <plurals name="moon_said_lit">
+        <item quantity="one">%1$s. Parte illuminata: %2$d per cento.</item>
+        <item quantity="many">%1$s. Parte illuminata: %2$d per cento.</item>
+        <item quantity="other">%1$s. Parte illuminata: %2$d per cento.</item>
+    </plurals>
+    <string name="moon_said_sun">Alba alle %1$s, tramonto alle %2$s.</string>
+
+    <!-- ===== Verse ===== -->
+
+    <string name="verse_none">Nessun versetto oggi</string>
+    <string name="verse_said_none">Nessun versetto oggi.</string>
+
+    <!-- ===== Photo ===== -->
+
+    <string name="photo_not_allowed_title">Accesso alle foto negato</string>
+    <string name="photo_not_allowed_line">Tocca qui per dare a Desk l’accesso alle foto</string>
+    <string name="photo_empty_title">Nessuna foto qui</string>
+    <string name="photo_empty_line">Tocca qui per scegliere una cartella</string>
+    <string name="photo_folder_unnamed">Foto</string>
+    <string name="photo_said_not_allowed">Accesso alle foto negato. Tocca per consentirlo.</string>
+    <string name="photo_said_empty">Nessuna foto qui. Tocca per scegliere una cartella.</string>
+    <string name="photo_said">Una foto.</string>
+
+    <!-- ===== The bars over the desk (shown after a tap) ===== -->
+
+    <string name="bar_leave">Esci dalla scrivania</string>
+    <string name="bar_settings">Impostazioni</string>
+    <string name="bar_previous">Schermata precedente</string>
+    <string name="bar_next">Schermata successiva</string>
+    <string name="bar_screen_of">Schermata %1$d di %2$d</string>
+</resources>

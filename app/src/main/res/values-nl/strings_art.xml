@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The words drawn on the desk's screens, and what a screen reader says for them, in Dutch. Informal "je".
+  "Agenda" and "afspraak", "Hele dag", "a.m." and "p.m." as CompactCalendar says them. Hours are "uur" ("1 uur 20 min"),
+  as CompactClock writes them. The time in words is in model/TimeWordsNl.kt.
+-->
+<resources>
+
+    <!-- ===== Times and dates, shared by every screen ===== -->
+
+    <string name="time_am">a.m.</string>
+    <string name="time_pm">p.m.</string>
+    <!-- The tightest form of a.m. and p.m., for the Week screen on a 12-hour phone (rare in Dutch). -->
+    <string name="time_tiny_am">%1$sa</string>
+    <string name="time_tiny_pm">%1$sp</string>
+    <string name="time_today">Vandaag</string>
+    <string name="time_tomorrow">Morgen</string>
+    <string name="time_yesterday">Gisteren</string>
+    <string name="time_date_range">%1$s – %2$s</string>
+    <plurals name="time_span_min">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="time_span_h">
+        <item quantity="one">%1$d uur</item>
+        <item quantity="other">%1$d uur</item>
+    </plurals>
+    <string name="time_span_h_min">%1$d uur %2$d min</string>
+    <string name="time_in">over %1$s</string>
+
+    <!-- ===== Calendar words shared by Glance, Up next, Today, Week, Month and Work day ===== -->
+
+    <string name="cal_not_allowed_title">Agenda niet toegestaan</string>
+    <string name="cal_not_allowed_line">Tik hier om Desk je agenda’s te laten lezen</string>
+    <string name="cal_not_allowed_short">Agenda niet toegestaan. Tik hier om toe te staan.</string>
+    <string name="cal_nothing_coming_up">Niets gepland</string>
+    <string name="cal_no_title">(Geen titel)</string>
+    <string name="cal_on_this_phone">Op deze telefoon</string>
+    <string name="cal_when_all_day">%1$s · Hele dag</string>
+    <string name="cal_when_now_until">Nu · tot %1$s</string>
+    <string name="cal_when_in">Over %1$s · %2$s</string>
+    <string name="cal_when_day_time">%1$s · %2$s</string>
+    <string name="cal_day_time">%1$s %2$s</string>
+    <string name="cal_short_today">Vandaag</string>
+    <string name="cal_short_tomorrow">Morgen</string>
+    <string name="cal_short_tomorrow_at">Morgen %1$s</string>
+    <string name="cal_short_now">Nu</string>
+    <string name="cal_said_not_allowed">Agenda niet toegestaan. Tik om toe te staan.</string>
+    <string name="cal_said_not_allowed_short">Agenda niet toegestaan.</string>
+    <string name="cal_said_nothing">Niets gepland.</string>
+    <string name="cal_said_event">%1$s: %2$s</string>
+    <string name="cal_said_item">%1$s, %2$s</string>
+
+    <!-- ===== Up next: the next event, large ===== -->
+
+    <string name="upnext_empty_title">Niets gepland</string>
+    <string name="upnext_empty_line">Je agenda’s zijn de komende zes weken leeg</string>
+    <string name="upnext_all_day">Hele dag</string>
+    <string name="upnext_said_all_day">Hele dag: %1$s.</string>
+    <!-- "locatie" rather than "in" or "op": the place may be a town, a building or a street, and each takes another word. -->
+    <string name="upnext_said_event_at">%1$s: %2$s, locatie %3$s</string>
+
+    <!-- ===== Today: today's events in a list ===== -->
+
+    <string name="today_all_day">Hele dag</string>
+    <string name="today_until">Tot %1$s</string>
+    <plurals name="today_more">
+        <item quantity="one">+%1$d meer</item>
+        <item quantity="other">+%1$d meer</item>
+    </plurals>
+    <string name="today_empty_title">Niets vandaag</string>
+    <string name="today_empty_tomorrow">Morgen: %1$s</string>
+    <string name="today_empty_none">Morgen ook niets</string>
+    <string name="today_next_all_day">Hele dag · %1$s</string>
+    <string name="today_next_at">%1$s · %2$s</string>
+    <string name="today_tomorrow_label">Morgen</string>
+    <string name="today_said_empty">Niets vandaag.</string>
+    <string name="today_said_tomorrow">Morgen: %1$s</string>
+    <string name="today_said_done">%1$s, %2$s, afgelopen</string>
+
+    <!-- ===== Week: the next seven days ===== -->
+
+    <plurals name="week_more">
+        <item quantity="one">+%1$d meer</item>
+        <item quantity="other">+%1$d meer</item>
+    </plurals>
+    <string name="week_said">Week, %1$s.</string>
+    <string name="week_said_day">%1$s %2$d: %3$s</string>
+    <string name="week_said_nothing">niets</string>
+
+    <!-- ===== Month ===== -->
+
+    <string name="month_said">%1$s %2$s. Vandaag is het %3$s.</string>
+    <string name="month_said_next">Binnenkort: %1$s</string>
+
+    <!-- ===== Work day: the working day in blocks of time ===== -->
+
+    <string name="workday_starts_at">Begint om %1$s</string>
+    <plurals name="workday_blocks">
+        <item quantity="one">%1$d blok</item>
+        <item quantity="other">%1$d blokken</item>
+    </plurals>
+    <string name="workday_done">Klaar voor vandaag</string>
+    <string name="workday_all_of">%1$d van %2$d</string>
+    <!-- "2 klaar · nog 6". -->
+    <string name="workday_progress">%1$s · %2$s</string>
+    <plurals name="workday_done_count">
+        <item quantity="one">%1$d klaar</item>
+        <item quantity="other">%1$d klaar</item>
+    </plurals>
+    <plurals name="workday_to_go_count">
+        <item quantity="one">nog %1$d</item>
+        <item quantity="other">nog %1$d</item>
+    </plurals>
+    <!-- "Tot 17:00": shorter than "Eindigt om 17:00", which would crowd the line it shares. -->
+    <string name="workday_ends_at">Tot %1$s</string>
+    <string name="workday_left">Nog %1$s</string>
+    <string name="workday_block_at">%1$s %2$s</string>
+    <string name="workday_all_day">Hele dag</string>
+    <string name="workday_focus_first">Als eerste</string>
+    <string name="workday_focus_now">Nu</string>
+    <string name="workday_focus_day">Werkdag</string>
+    <string name="workday_free_time">Vrije tijd</string>
+    <string name="workday_starts_in">Begint over %1$s</string>
+    <string name="workday_next_item">%1$s · %2$s</string>
+    <string name="workday_next_label">Daarna</string>
+    <string name="workday_said_focus">%1$s: %2$s, %3$s.</string>
+    <string name="workday_said_next">Daarna: %1$s.</string>
+    <string name="workday_said_free">vrij</string>
+    <string name="workday_said_block">%1$s: %2$s</string>
+    <string name="workday_said_block_done">%1$s: %2$s, afgelopen</string>
+    <string name="workday_said_block_now">%1$s: %2$s, nu, %3$s</string>
+
+    <!-- ===== Dial ===== -->
+
+    <string name="dial_window">%1$s %2$d</string>
+
+    <!-- ===== World clocks ===== -->
+
+    <string name="world_today">Vandaag</string>
+    <string name="world_tomorrow">Morgen</string>
+    <string name="world_yesterday">Gisteren</string>
+    <string name="world_note">%1$s · %2$s</string>
+    <string name="world_offset_hours">%1$s uur</string>
+    <string name="world_empty_title">Geen steden</string>
+    <string name="world_empty_line">Voeg er een paar toe in Instellingen</string>
+
+    <!-- ===== Year: the year as dots ===== -->
+
+    <plurals name="year_left">
+        <item quantity="one">Nog %1$d dag</item>
+        <item quantity="other">Nog %1$d dagen</item>
+    </plurals>
+    <string name="year_gone">%1$d%% voorbij</string>
+    <string name="year_said">%1$d: %2$s, %3$s.</string>
+    <plurals name="year_said_left">
+        <item quantity="one">nog %1$d dag</item>
+        <item quantity="other">nog %1$d dagen</item>
+    </plurals>
+    <plurals name="year_said_gone">
+        <item quantity="one">%1$d procent voorbij</item>
+        <item quantity="other">%1$d procent voorbij</item>
+    </plurals>
+
+    <!-- ===== Countdown: days to go to one date ===== -->
+
+    <string name="countdown_today">Vandaag</string>
+    <plurals name="countdown_to_go">
+        <item quantity="one">dag te gaan</item>
+        <item quantity="other">dagen te gaan</item>
+    </plurals>
+    <plurals name="countdown_ago">
+        <item quantity="one">dag geleden</item>
+        <item quantity="other">dagen geleden</item>
+    </plurals>
+    <string name="countdown_said">%1$s, %2$s: %3$s</string>
+    <string name="countdown_said_today">vandaag</string>
+    <plurals name="countdown_said_to_go">
+        <item quantity="one">nog %1$d dag</item>
+        <item quantity="other">nog %1$d dagen</item>
+    </plurals>
+    <plurals name="countdown_said_ago">
+        <item quantity="one">%1$d dag geleden</item>
+        <item quantity="other">%1$d dagen geleden</item>
+    </plurals>
+
+    <!-- ===== Weather ===== -->
+
+    <string name="weather_sunny">Zonnig</string>
+    <string name="weather_clear">Helder</string>
+    <string name="weather_mostly_sunny">Vrij zonnig</string>
+    <string name="weather_mostly_clear">Licht bewolkt</string>
+    <string name="weather_partly_cloudy">Half bewolkt</string>
+    <string name="weather_cloudy">Bewolkt</string>
+    <string name="weather_fog">Mist</string>
+    <string name="weather_drizzle">Motregen</string>
+    <!-- Freezing drizzle: "onderkoelde motregen" is the weather service's term, too long for Glance. -->
+    <string name="weather_freezing_drizzle">Lichte ijzel</string>
+    <string name="weather_light_rain">Lichte regen</string>
+    <string name="weather_rain">Regen</string>
+    <string name="weather_heavy_rain">Zware regen</string>
+    <string name="weather_freezing_rain">IJzel</string>
+    <string name="weather_light_snow">Lichte sneeuw</string>
+    <string name="weather_snow">Sneeuw</string>
+    <string name="weather_heavy_snow">Zware sneeuw</string>
+    <string name="weather_snow_grains">Motsneeuw</string>
+    <string name="weather_showers">Regenbuien</string>
+    <string name="weather_heavy_showers">Zware buien</string>
+    <string name="weather_snow_showers">Sneeuwbuien</string>
+    <string name="weather_thunderstorms">Onweer</string>
+    <string name="weather_storms_hail">Hagelonweer</string>
+    <string name="weather_feels_like">Voelt als %1$s</string>
+    <string name="weather_high_low">Max %1$s · Min %2$s</string>
+    <!-- Glance has no room for "Max" and "Min": "16° / 7°", highest first, as Dutch weather apps write it. -->
+    <string name="glance_high_low">%1$s / %2$s</string>
+    <string name="weather_tomorrow">Morgen</string>
+    <string name="weather_rain_chance">%1$d%%</string>
+    <string name="weather_from">Van %1$s</string>
+    <string name="weather_from_day">Van %1$s %2$s</string>
+    <string name="weather_no_place_title">Nog instellen</string>
+    <string name="weather_no_place_line">Tik hier om je plaats te kiezen</string>
+    <string name="weather_waiting_title">Nog geen weerbericht</string>
+    <string name="weather_waiting_line">Het komt zodra de telefoon online is</string>
+    <string name="weather_said_no_place">Weer. Nog instellen: tik om je plaats te kiezen.</string>
+    <string name="weather_said_waiting">Weer in %1$s. Nog geen weerbericht.</string>
+    <string name="weather_said">Weer in %1$s: %2$s, %3$s.</string>
+
+    <!-- ===== Moon ===== -->
+
+    <string name="moon_phase_new">Nieuwe maan</string>
+    <string name="moon_phase_waxing_crescent">Wassende sikkel</string>
+    <string name="moon_phase_first_quarter">Eerste kwartier</string>
+    <string name="moon_phase_waxing_gibbous">Wassende maan</string>
+    <string name="moon_phase_full">Volle maan</string>
+    <string name="moon_phase_waning_gibbous">Afnemende maan</string>
+    <string name="moon_phase_last_quarter">Laatste kwartier</string>
+    <string name="moon_phase_waning_crescent">Afnemende sikkel</string>
+    <string name="moon_lit">%1$d%% verlicht</string>
+    <plurals name="moon_said_lit">
+        <item quantity="one">%1$s, %2$d procent verlicht.</item>
+        <item quantity="other">%1$s, %2$d procent verlicht.</item>
+    </plurals>
+    <string name="moon_said_sun">Zonsopgang %1$s, zonsondergang %2$s.</string>
+
+    <!-- ===== Verse ===== -->
+
+    <string name="verse_none">Geen bijbeltekst vandaag</string>
+    <string name="verse_said_none">Geen bijbeltekst vandaag.</string>
+
+    <!-- ===== Photo ===== -->
+
+    <string name="photo_not_allowed_title">Foto’s niet toegestaan</string>
+    <string name="photo_not_allowed_line">Tik hier om Desk je foto’s te laten tonen</string>
+    <string name="photo_empty_title">Geen foto’s hier</string>
+    <string name="photo_empty_line">Tik hier om een map te kiezen</string>
+    <string name="photo_folder_unnamed">Foto’s</string>
+    <string name="photo_said_not_allowed">Foto’s niet toegestaan. Tik om toe te staan.</string>
+    <string name="photo_said_empty">Geen foto’s hier. Tik om een map te kiezen.</string>
+    <string name="photo_said">Een foto.</string>
+
+    <!-- ===== The bars over the desk (shown after a tap) ===== -->
+
+    <!-- The ← closes the desk, so: "Desk sluiten". -->
+    <string name="bar_leave">Desk sluiten</string>
+    <string name="bar_settings">Instellingen</string>
+    <string name="bar_previous">Vorig scherm</string>
+    <string name="bar_next">Volgend scherm</string>
+    <string name="bar_screen_of">Scherm %1$d van %2$d</string>
+</resources>

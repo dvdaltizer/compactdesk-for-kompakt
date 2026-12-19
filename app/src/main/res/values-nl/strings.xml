@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Desk in Dutch: Settings, About and Buy me a coffee. Informal "je". Buttons are infinitives ("Opslaan", "Weghalen").
+  Words shared with CompactClock (About, documents, coffee, page turns, the credits with Luke 11:9 from the Statenvertaling)
+  are copied from it word for word. "Agenda" for calendar, as Android and CompactCalendar say it in Dutch.
+-->
+<resources>
+    <!-- The screens' names, in Settings and on the desk's top bar. -->
+    <string name="face_glance">Overzicht</string>
+    <string name="face_bigtime">Grote klok</string>
+    <string name="face_dial">Wijzerplaat</string>
+    <string name="face_dotdial">Stippenwijzerplaat</string>
+    <string name="face_words">Woordklok</string>
+    <string name="face_flip">Flipklok</string>
+    <string name="face_dots">Stippenklok</string>
+    <string name="face_world">Wereldklok</string>
+    <string name="face_upnext">Volgende afspraak</string>
+    <string name="face_today">Vandaag</string>
+    <string name="face_workday">Werkdag</string>
+    <string name="face_week">Week</string>
+    <string name="face_month">Maand</string>
+    <string name="face_year">Jaar</string>
+    <string name="face_countdown">Aftellen</string>
+    <string name="face_weather">Weer</string>
+    <string name="face_moon">Maan</string>
+    <string name="face_verse">Bijbeltekst</string>
+    <string name="face_photo">Foto</string>
+
+    <!-- The headings the screens are listed under in Settings. -->
+    <string name="group_clocks">Klokken</string>
+    <string name="group_calendar">Agenda</string>
+    <string name="group_days">Dagen tellen</string>
+    <string name="group_sky">Weer en lucht</string>
+    <string name="group_pictures">Tekst en beeld</string>
+
+    <string name="page_previous">Vorige pagina</string>
+    <string name="page_next">Volgende pagina</string>
+
+    <!-- Read out by a screen reader. -->
+    <string name="back">Terug</string>
+    <string name="stop_choosing">Stoppen met kiezen</string>
+    <string name="close">Sluiten</string>
+    <string name="desk_next">Volgend scherm</string>
+    <string name="desk_previous">Vorig scherm</string>
+    <string name="settings">Instellingen</string>
+
+    <!-- Buttons. -->
+    <string name="save">Opslaan</string>
+    <string name="allow">Toestaan</string>
+
+    <!-- Settings' first screen. -->
+    <string name="screens">Schermen</string>
+    <string name="screens_on_of">%1$d van %2$d aan</string>
+    <string name="screen_on">Aan</string>
+    <string name="screen_off">Uit</string>
+    <string name="turning">Stand</string>
+    <string name="turning_upright">Staand</string>
+    <string name="turning_cord_left">Liggend, kabel links</string>
+    <string name="turning_cord_right">Liggend, kabel rechts</string>
+    <string name="turning_upside_down">Ondersteboven</string>
+    <string name="turning_cord_left_short">Kabel links</string>
+    <string name="turning_cord_right_short">Kabel rechts</string>
+    <string name="cycle">Scherm wisselen</string>
+    <string name="cycle_never">Nooit</string>
+    <string name="cycle_5">Om de 5 minuten</string>
+    <string name="cycle_15">Om de 15 minuten</string>
+    <string name="cycle_30">Om de 30 minuten</string>
+    <string name="cycle_60">Elk uur</string>
+    <string name="cycle_5_short">5 min</string>
+    <string name="cycle_15_short">15 min</string>
+    <string name="cycle_30_short">30 min</string>
+    <string name="cycle_60_short">Elk uur</string>
+    <string name="stay_on">Scherm blijft aan</string>
+    <string name="stay_on_always">Altijd</string>
+    <string name="stay_on_charging">Tijdens het opladen</string>
+    <string name="stay_on_charging_short">Bij opladen</string>
+    <string name="stay_on_note">Zonder lader gaat de telefoon na de gebruikelijke tijd in de slaapstand.</string>
+    <string name="town">Plaats</string>
+    <string name="not_set">Niet ingesteld</string>
+    <string name="calendars">Agenda’s</string>
+    <string name="not_allowed">Niet toegestaan</string>
+    <string name="calendars_all">Alle</string>
+    <string name="calendars_some">Sommige</string>
+    <string name="calendars_some_of">%1$d van %2$d</string>
+    <string name="about">Over de app</string>
+
+    <!-- One screen's page in Settings. -->
+    <string name="face_show">Tonen</string>
+    <string name="face_preview">Zo ziet %1$s eruit</string>
+    <string name="face_upright">Staand</string>
+    <string name="face_sideways">Liggend</string>
+    <string name="face_show_on_desk">In Desk tonen</string>
+    <string name="world_add">Stad toevoegen</string>
+    <string name="world_city_hint">Stad</string>
+    <string name="world_remove">Weghalen</string>
+    <string name="world_remove_title">%1$s weghalen?</string>
+    <string name="countdown_name">Naam</string>
+    <string name="countdown_date">Datum</string>
+    <string name="countdown_name_hint">Waar je naar aftelt</string>
+    <string name="countdown_christmas">Kerstmis</string>
+    <string name="countdown_next_christmas">Volgende Kerstmis</string>
+    <string name="countdown_month">Maand</string>
+    <string name="countdown_day">Dag</string>
+    <string name="countdown_year">Jaar</string>
+    <!-- "Maand eerder", "Jaar later": the noun first, so no adjective has to agree with it. -->
+    <string name="step_earlier">%1$s eerder</string>
+    <string name="step_later">%1$s later</string>
+    <string name="temperature">Temperatuur</string>
+    <string name="temperature_f">Fahrenheit, °F</string>
+    <string name="temperature_c">Celsius, °C</string>
+    <string name="work_focus">Eén taak tegelijk</string>
+    <string name="work_start">Begintijd</string>
+    <string name="work_end">Eindtijd</string>
+    <string name="work_blocks">Blokken</string>
+    <string name="work_block_30">Een half uur</string>
+    <string name="work_block_60">Een uur</string>
+    <string name="work_block_90">Anderhalf uur</string>
+    <string name="work_block_120">Twee uur</string>
+    <string name="work_block_30_short">Half uur</string>
+    <string name="work_block_60_short">1 uur</string>
+    <string name="work_block_90_short">1½ uur</string>
+    <string name="work_block_120_short">2 uur</string>
+    <string name="verse_translation">Vertaling</string>
+    <string name="photo_folder">Map</string>
+    <string name="photo_all">Alle foto’s</string>
+    <string name="photo_every">Foto wisselen</string>
+    <string name="photo_every_15">Om de 15 minuten</string>
+    <string name="photo_every_60">Elk uur</string>
+    <string name="photo_every_180">Om de 3 uur</string>
+    <string name="photo_every_day">Elke dag</string>
+    <string name="photo_every_15_short">15 min</string>
+    <string name="photo_every_60_short">Elk uur</string>
+    <string name="photo_every_180_short">3 uur</string>
+    <string name="photo_every_day_short">Dagelijks</string>
+    <string name="photo_fill">Scherm vullen</string>
+    <string name="photo_time">Tijd onder de foto</string>
+    <plurals name="photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="other">%1$d foto’s</item>
+    </plurals>
+    <string name="photo_none">Nog geen foto’s</string>
+    <string name="photo_none_line">Foto’s die je op deze telefoon maakt of bewaart, verschijnen hier.</string>
+
+    <!-- Choosing the town. -->
+    <string name="town_hint">Stad of dorp</string>
+    <string name="town_looking">Zoeken…</string>
+    <string name="town_offline">Offline. Probeer het opnieuw met internet aan.</string>
+    <string name="town_none">Geen plaatsen gevonden</string>
+    <string name="town_note">Voor het weer en de tijden van zonsopgang en zonsondergang. Alleen de positie van de plaats gaat naar Open-Meteo.</string>
+
+    <!-- Choosing which calendars show. -->
+    <string name="calendar_shown">Zichtbaar</string>
+    <string name="calendar_hidden">Verborgen</string>
+    <string name="calendars_not_allowed">Agenda niet toegestaan</string>
+    <string name="calendars_only_reads">Desk leest je agenda’s alleen. Het wijzigt ze nooit.</string>
+    <string name="calendars_none">Nog geen agenda’s</string>
+    <string name="calendars_none_line">CompactCalendar of DAVx⁵ kan er een paar op deze telefoon zetten.</string>
+
+    <!-- About. -->
+    <string name="about_app">App</string>
+    <string name="about_version">Versie</string>
+    <string name="about_made_by">Gemaakt door</string>
+    <string name="about_questions">Vragen</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_value">Geen accounts, geen advertenties, geen tracking. Desk gaat alleen online voor het weer in je plaats.</string>
+    <string name="doc_privacy">Privacybeleid</string>
+    <string name="doc_privacy_title">Privacybeleid</string>
+    <string name="doc_terms">Gebruiksvoorwaarden</string>
+    <string name="doc_terms_title">Voorwaarden</string>
+    <string name="doc_licences">Opensourcelicenties</string>
+    <string name="doc_licences_title">Licenties</string>
+    <string name="doc_in_english">Dit document is in het Engels.</string>
+
+    <!-- Buy me a coffee, from About. -->
+    <string name="coffee">Trakteer op koffie</string>
+    <string name="coffee_why">%1$s is gratis, zonder advertenties of tracking. Maakt het je dagen een beetje beter, dan kun je me op koffie trakteren.</string>
+    <string name="coffee_code">Een code die %1$s opent</string>
+    <string name="coffee_scan">Scan hem met een andere telefoon</string>
+
+    <!-- The credits at the end of About. -->
+    <string name="credits_made_with_love">Met liefde gemaakt voor de Mudita Kompakt</string>
+    <string name="credits_by">door David Altizer</string>
+    <string name="credits_verse">“Zoekt, en gij zult vinden;\nklopt, en u zal\nopengedaan worden.”</string>
+    <string name="credits_verse_reference">Lukas 11:9</string>
+</resources>

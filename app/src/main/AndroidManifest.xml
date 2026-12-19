@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Up next, Today, Week and Month read the phone's calendars (Datebook's, DAVx⁵'s, Mudita's). Nothing is changed. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <!-- Photo shows pictures from a folder on the phone. -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <!-- Only the weather for your town (Open-Meteo), and looking a town up. Nothing else is sent. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".DeskApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Desk">
+        <!-- Buttons (app.kompaktkeys) leaves the side keys to Desk: they turn to the next or the previous screen. -->
+        <meta-data android:name="app.kompaktkeys.keys" android:value="app" />
+
+        <!-- The desk: always portrait to Android; it turns its own picture (MuditaOS's status bar misbehaves in
+             landscape, see Catbox Go), the way Settings › Turning says. -->
+        <activity
+            android:name=".DeskActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Desk.Full"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+        <!-- Settings from Slow Pixels for Mac over the cable (Remote.kt). Only adb, which holds DUMP, can send them. -->
+        <receiver android:name=".Remote" android:exported="true" android:permission="android.permission.DUMP">
+            <intent-filter><action android:name="app.kompakt.desk.CONTROL" /></intent-filter>
+        </receiver>
+    </application>
+</manifest>

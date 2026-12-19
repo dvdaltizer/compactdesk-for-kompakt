@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Italiano. Si dà del tu a chi legge, e i pulsanti sono all'imperativo ("Salva", "Rimuovi"), come nel software di Mudita.
+  The About, coffee and credits words (with Luke 11:9) are CompactClock's, copied word for word.
+  "The desk" is "la scrivania" (as the computer desktop is in Italian). The app's own name, Desk, stays.
+-->
+<resources>
+    <!-- The screens' names, in Settings and on the desk's top bar. -->
+    <string name="face_glance">Panoramica</string>
+    <string name="face_bigtime">Ora in grande</string>
+    <string name="face_dial">Quadrante</string>
+    <string name="face_dotdial">Quadrante a punti</string>
+    <string name="face_words">Ora in parole</string>
+    <string name="face_flip">Orologio a palette</string>
+    <string name="face_dots">Punti</string>
+    <string name="face_world">Ore locali</string>
+    <string name="face_upnext">Prossimo impegno</string>
+    <string name="face_today">Oggi</string>
+    <string name="face_workday">Giornata</string>
+    <string name="face_week">Settimana</string>
+    <string name="face_month">Mese</string>
+    <string name="face_year">Anno</string>
+    <string name="face_countdown">Countdown</string>
+    <string name="face_weather">Meteo</string>
+    <string name="face_moon">Luna</string>
+    <string name="face_verse">Versetto</string>
+    <string name="face_photo">Foto</string>
+
+    <!-- The headings the screens are listed under in Settings. -->
+    <string name="group_clocks">Orologi</string>
+    <string name="group_calendar">Calendario</string>
+    <string name="group_days">Contare i giorni</string>
+    <string name="group_sky">Meteo e cielo</string>
+    <string name="group_pictures">Parole e immagini</string>
+
+    <string name="page_previous">Pagina precedente</string>
+    <string name="page_next">Pagina successiva</string>
+
+    <string name="back">Indietro</string>
+    <string name="stop_choosing">Termina selezione</string>
+    <string name="close">Chiudi</string>
+    <string name="desk_next">Schermata successiva</string>
+    <string name="desk_previous">Schermata precedente</string>
+    <string name="settings">Impostazioni</string>
+
+    <string name="save">Salva</string>
+    <string name="allow">Consenti</string>
+
+    <!-- Settings' first screen. On and Off agree with "schermata", as in CompactClock's "Attiva" and "Spenta". -->
+    <string name="screens">Schermate</string>
+    <string name="screens_on_of">%1$d di %2$d attive</string>
+    <string name="screen_on">Attiva</string>
+    <string name="screen_off">Disattivata</string>
+    <string name="turning">Orientamento</string>
+    <string name="turning_upright">In verticale</string>
+    <string name="turning_cord_left">Di lato, cavo a sinistra</string>
+    <string name="turning_cord_right">Di lato, cavo a destra</string>
+    <string name="turning_upside_down">Capovolto</string>
+    <string name="turning_cord_left_short">Cavo a sinistra</string>
+    <string name="turning_cord_right_short">Cavo a destra</string>
+    <string name="cycle">Cambio schermata</string>
+    <string name="cycle_never">Mai</string>
+    <string name="cycle_5">Ogni 5 minuti</string>
+    <string name="cycle_15">Ogni 15 minuti</string>
+    <string name="cycle_30">Ogni 30 minuti</string>
+    <string name="cycle_60">Ogni ora</string>
+    <string name="cycle_5_short">5 min</string>
+    <string name="cycle_15_short">15 min</string>
+    <string name="cycle_30_short">30 min</string>
+    <string name="cycle_60_short">Ogni ora</string>
+    <string name="stay_on">Schermo acceso</string>
+    <string name="stay_on_always">Sempre</string>
+    <string name="stay_on_charging">Durante la ricarica</string>
+    <string name="stay_on_charging_short">In carica</string>
+    <string name="stay_on_note">Quando non è in carica, il telefono va in standby dopo il tempo impostato.</string>
+    <string name="town">Località</string>
+    <string name="not_set">Non impostata</string>
+    <string name="calendars">Calendari</string>
+    <string name="not_allowed">Non consentito</string>
+    <string name="calendars_all">Tutti</string>
+    <string name="calendars_some">Alcuni</string>
+    <string name="calendars_some_of">%1$d di %2$d</string>
+    <string name="about">Informazioni</string>
+
+    <!-- One screen's page in Settings. -->
+    <string name="face_show">Mostra</string>
+    <string name="face_preview">Anteprima di %1$s</string>
+    <string name="face_upright">In verticale</string>
+    <string name="face_sideways">Di lato</string>
+    <string name="face_show_on_desk">Mostra sulla scrivania</string>
+    <string name="world_add">Aggiungi una città</string>
+    <string name="world_city_hint">Città</string>
+    <string name="world_remove">Rimuovi</string>
+    <string name="world_remove_title">Rimuovere %1$s?</string>
+    <string name="countdown_name">Nome</string>
+    <string name="countdown_date">Data</string>
+    <string name="countdown_name_hint">L’evento che aspetti</string>
+    <string name="countdown_christmas">Natale</string>
+    <string name="countdown_next_christmas">Prossimo Natale</string>
+    <string name="countdown_month">Mese</string>
+    <string name="countdown_day">Giorno</string>
+    <string name="countdown_year">Anno</string>
+    <!-- Mese, Giorno and Anno are all masculine. -->
+    <string name="step_earlier">%1$s precedente</string>
+    <string name="step_later">%1$s successivo</string>
+    <string name="temperature">Temperatura</string>
+    <string name="temperature_f">Fahrenheit, °F</string>
+    <string name="temperature_c">Celsius, °C</string>
+    <string name="work_focus">Una cosa alla volta</string>
+    <string name="work_start">Inizio giornata</string>
+    <string name="work_end">Fine giornata</string>
+    <string name="work_blocks">Blocchi</string>
+    <string name="work_block_30">Mezz’ora</string>
+    <string name="work_block_60">Un’ora</string>
+    <string name="work_block_90">Un’ora e mezza</string>
+    <string name="work_block_120">Due ore</string>
+    <string name="work_block_30_short">Mezz’ora</string>
+    <string name="work_block_60_short">1 ora</string>
+    <string name="work_block_90_short">1,5 ore</string>
+    <string name="work_block_120_short">2 ore</string>
+    <string name="verse_translation">Traduzione</string>
+    <string name="photo_folder">Cartella</string>
+    <string name="photo_all">Tutte le foto</string>
+    <string name="photo_every">Cambio foto</string>
+    <string name="photo_every_15">Ogni 15 minuti</string>
+    <string name="photo_every_60">Ogni ora</string>
+    <string name="photo_every_180">Ogni 3 ore</string>
+    <string name="photo_every_day">Ogni giorno</string>
+    <string name="photo_every_15_short">15 min</string>
+    <string name="photo_every_60_short">Ogni ora</string>
+    <string name="photo_every_180_short">3 ore</string>
+    <string name="photo_every_day_short">Ogni giorno</string>
+    <string name="photo_fill">Riempi lo schermo</string>
+    <string name="photo_time">Ora sotto la foto</string>
+    <plurals name="photos">
+        <item quantity="one">%1$d foto</item>
+        <item quantity="many">%1$d foto</item>
+        <item quantity="other">%1$d foto</item>
+    </plurals>
+    <string name="photo_none">Ancora nessuna foto</string>
+    <string name="photo_none_line">Qui compariranno le foto che scatti o salvi su questo telefono.</string>
+
+    <!-- Choosing the town. -->
+    <string name="town_hint">Città o paese</string>
+    <string name="town_looking">Ricerca…</string>
+    <string name="town_offline">Sei offline. Riprova con internet attivo.</string>
+    <string name="town_none">Nessuna località trovata</string>
+    <string name="town_note">Serve per il meteo e per l’alba e il tramonto. A Open-Meteo viene inviata solo la posizione della località.</string>
+
+    <!-- Choosing which calendars show. -->
+    <string name="calendar_shown">Mostrato</string>
+    <string name="calendar_hidden">Nascosto</string>
+    <string name="calendars_not_allowed">Accesso al calendario negato</string>
+    <string name="calendars_only_reads">Desk legge i tuoi calendari, ma non li modifica mai.</string>
+    <string name="calendars_none">Ancora nessun calendario</string>
+    <string name="calendars_none_line">CompactCalendar o DAVx⁵ possono aggiungerne su questo telefono.</string>
+
+    <!-- About. -->
+    <string name="about_app">App</string>
+    <string name="about_version">Versione</string>
+    <string name="about_made_by">Creata da</string>
+    <string name="about_questions">Domande</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_value">Niente account, niente pubblicità, niente tracciamento. Desk va online solo per il meteo della tua località.</string>
+    <string name="doc_privacy">Informativa sulla privacy</string>
+    <string name="doc_privacy_title">Privacy</string>
+    <string name="doc_terms">Termini di utilizzo</string>
+    <string name="doc_terms_title">Termini di utilizzo</string>
+    <string name="doc_licences">Licenze open source</string>
+    <string name="doc_licences_title">Licenze</string>
+    <string name="doc_in_english">Questo documento è in inglese.</string>
+
+    <!-- Buy me a coffee. -->
+    <string name="coffee">Offrimi un caffè</string>
+    <string name="coffee_why">%1$s è gratis, senza pubblicità né tracciamento. Se rende le tue giornate un po’ migliori, puoi offrirmi un caffè.</string>
+    <string name="coffee_code">Un codice che apre %1$s</string>
+    <string name="coffee_scan">Scansionalo con un altro telefono</string>
+
+    <!-- The credits. -->
+    <string name="credits_made_with_love">Fatto con amore per il Mudita Kompakt</string>
+    <string name="credits_by">da David Altizer</string>
+    <string name="credits_verse">«Cercate e troverete;\npicchiate,\ne vi sarà aperto.»</string>
+    <string name="credits_verse_reference">Luca 11:9</string>
+</resources>

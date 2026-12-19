@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Desk in French: Settings, About and Buy me a coffee. The words drawn on the desk's screens are in strings_art.xml.
+  "vous" in sentences, buttons as infinitives, the typographic apostrophe ’, a non-breaking space before ? ! : and
+  between a number and its unit, as in CompactClock. The About, coffee and credits words (with Luke 11:9) are
+  CompactClock's, word for word.
+-->
+<resources>
+    <!-- The screens' names. -->
+    <string name="face_glance">Coup d’œil</string>
+    <string name="face_bigtime">Heure en grand</string>
+    <string name="face_dial">Cadran</string>
+    <string name="face_dotdial">Cadran à points</string>
+    <string name="face_words">En toutes lettres</string>
+    <string name="face_flip">Palettes</string>
+    <string name="face_dots">Points</string>
+    <string name="face_world">Heure mondiale</string>
+    <string name="face_upnext">À venir</string>
+    <string name="face_today">Aujourd’hui</string>
+    <string name="face_workday">Ma journée</string>
+    <string name="face_week">Semaine</string>
+    <string name="face_month">Mois</string>
+    <string name="face_year">Année</string>
+    <string name="face_countdown">Décompte</string>
+    <string name="face_weather">Météo</string>
+    <string name="face_moon">Lune</string>
+    <string name="face_verse">Verset</string>
+    <string name="face_photo">Photo</string>
+
+    <!-- The headings the screens are listed under. -->
+    <string name="group_clocks">Horloges</string>
+    <string name="group_calendar">Calendrier</string>
+    <string name="group_days">Compter les jours</string>
+    <string name="group_sky">Météo et ciel</string>
+    <string name="group_pictures">Mots et images</string>
+
+    <string name="page_previous">Page précédente</string>
+    <string name="page_next">Page suivante</string>
+
+    <string name="back">Retour</string>
+    <string name="stop_choosing">Arrêter la sélection</string>
+    <string name="close">Fermer</string>
+    <string name="desk_next">Écran suivant</string>
+    <string name="desk_previous">Écran précédent</string>
+    <string name="settings">Paramètres</string>
+
+    <string name="save">Valider</string>
+    <string name="allow">Autoriser</string>
+
+    <!-- Settings' first screen. -->
+    <string name="screens">Écrans</string>
+    <string name="screens_on_of">%1$d sur %2$d activés</string>
+    <!-- Agrees with "écran" (masculine). -->
+    <string name="screen_on">Activé</string>
+    <string name="screen_off">Désactivé</string>
+    <string name="turning">Orientation</string>
+    <string name="turning_upright">Debout</string>
+    <string name="turning_cord_left">Sur le côté, câble à gauche</string>
+    <string name="turning_cord_right">Sur le côté, câble à droite</string>
+    <string name="turning_upside_down">À l’envers</string>
+    <string name="turning_cord_left_short">Câble à gauche</string>
+    <string name="turning_cord_right_short">Câble à droite</string>
+    <string name="cycle">Changer d’écran</string>
+    <string name="cycle_never">Jamais</string>
+    <string name="cycle_5">Toutes les 5 minutes</string>
+    <string name="cycle_15">Toutes les 15 minutes</string>
+    <string name="cycle_30">Toutes les 30 minutes</string>
+    <string name="cycle_60">Toutes les heures</string>
+    <string name="cycle_5_short">5 min</string>
+    <string name="cycle_15_short">15 min</string>
+    <string name="cycle_30_short">30 min</string>
+    <string name="cycle_60_short">Chaque heure</string>
+    <string name="stay_on">Écran allumé</string>
+    <string name="stay_on_always">Toujours</string>
+    <string name="stay_on_charging">Pendant la charge</string>
+    <string name="stay_on_charging_short">En charge</string>
+    <string name="stay_on_note">Hors du chargeur, le téléphone se met en veille après son délai habituel.</string>
+    <string name="town">Ville</string>
+    <!-- Agrees with "ville" (feminine). -->
+    <string name="not_set">Non définie</string>
+    <string name="calendars">Calendriers</string>
+    <string name="not_allowed">Non autorisé</string>
+    <string name="calendars_all">Tous</string>
+    <string name="calendars_some">Certains</string>
+    <string name="calendars_some_of">%1$d sur %2$d</string>
+    <string name="about">À propos</string>
+
+    <!-- One screen's page. -->
+    <string name="face_show">Afficher</string>
+    <string name="face_preview">Aperçu de l’écran %1$s</string>
+    <string name="face_upright">Debout</string>
+    <string name="face_sideways">Sur le côté</string>
+    <string name="face_show_on_desk">Afficher sur le bureau</string>
+    <string name="world_add">Ajouter une ville</string>
+    <string name="world_city_hint">Ville</string>
+    <string name="world_remove">Retirer</string>
+    <string name="world_remove_title">Retirer %1$s ?</string>
+    <string name="countdown_name">Nom</string>
+    <string name="countdown_date">Date</string>
+    <string name="countdown_name_hint">Ce que vous attendez</string>
+    <string name="countdown_christmas">Noël</string>
+    <string name="countdown_next_christmas">Noël prochain</string>
+    <string name="countdown_month">Mois</string>
+    <string name="countdown_day">Jour</string>
+    <string name="countdown_year">Année</string>
+    <!-- "Mois : reculer". Said this way round because "précédent" would have to agree with Mois, Jour (masculine) and Année (feminine). -->
+    <string name="step_earlier">%1$s : reculer</string>
+    <string name="step_later">%1$s : avancer</string>
+    <string name="temperature">Température</string>
+    <string name="temperature_f">Fahrenheit, °F</string>
+    <string name="temperature_c">Celsius, °C</string>
+    <string name="work_focus">Une tâche à la fois</string>
+    <string name="work_start">Début de journée</string>
+    <string name="work_end">Fin de journée</string>
+    <string name="work_blocks">Créneaux</string>
+    <string name="work_block_30">Une demi-heure</string>
+    <string name="work_block_60">Une heure</string>
+    <string name="work_block_90">Une heure et demie</string>
+    <string name="work_block_120">Deux heures</string>
+    <string name="work_block_30_short">Demi-heure</string>
+    <string name="work_block_60_short">1 heure</string>
+    <string name="work_block_90_short">1 h 30</string>
+    <string name="work_block_120_short">2 heures</string>
+    <string name="verse_translation">Traduction</string>
+    <string name="photo_folder">Dossier</string>
+    <string name="photo_all">Toutes les photos</string>
+    <string name="photo_every">Changer de photo</string>
+    <string name="photo_every_15">Toutes les 15 minutes</string>
+    <string name="photo_every_60">Toutes les heures</string>
+    <string name="photo_every_180">Toutes les 3 heures</string>
+    <string name="photo_every_day">Tous les jours</string>
+    <string name="photo_every_15_short">15 min</string>
+    <string name="photo_every_60_short">Chaque heure</string>
+    <string name="photo_every_180_short">3 heures</string>
+    <string name="photo_every_day_short">Chaque jour</string>
+    <string name="photo_fill">Remplir l’écran</string>
+    <string name="photo_time">Heure sous la photo</string>
+    <plurals name="photos">
+        <item quantity="one">%1$d photo</item>
+        <item quantity="many">%1$d photos</item>
+        <item quantity="other">%1$d photos</item>
+    </plurals>
+    <string name="photo_none">Pas encore de photos</string>
+    <string name="photo_none_line">Les photos prises ou enregistrées sur ce téléphone s’afficheront ici.</string>
+
+    <!-- Choosing the town. -->
+    <string name="town_hint">Ville ou village</string>
+    <string name="town_looking">Recherche…</string>
+    <string name="town_offline">Hors ligne. Réessayez avec une connexion Internet.</string>
+    <string name="town_none">Aucune ville trouvée</string>
+    <string name="town_note">Pour la météo et le lever et le coucher du soleil. Seule la position de la ville est envoyée, à Open-Meteo.</string>
+
+    <!-- Choosing which calendars show. Agree with "calendrier" (masculine). -->
+    <string name="calendar_shown">Affiché</string>
+    <string name="calendar_hidden">Masqué</string>
+    <string name="calendars_not_allowed">Calendrier non autorisé</string>
+    <string name="calendars_only_reads">Desk ne fait que lire vos calendriers. Il ne les modifie jamais.</string>
+    <string name="calendars_none">Pas encore de calendrier</string>
+    <string name="calendars_none_line">CompactCalendar ou DAVx⁵ peuvent en ajouter sur ce téléphone.</string>
+
+    <!-- About. -->
+    <string name="about_app">Appli</string>
+    <string name="about_version">Version</string>
+    <string name="about_made_by">Créée par</string>
+    <string name="about_questions">Questions</string>
+    <string name="about_privacy">Confidentialité</string>
+    <string name="about_privacy_value">Pas de compte, pas de publicité, pas de pistage. Desk ne va sur Internet que pour la météo de votre ville.</string>
+    <string name="doc_privacy">Politique de confidentialité</string>
+    <string name="doc_privacy_title">Confidentialité</string>
+    <string name="doc_terms">Conditions d’utilisation</string>
+    <string name="doc_terms_title">Conditions</string>
+    <string name="doc_licences">Licences open source</string>
+    <string name="doc_licences_title">Licences</string>
+    <string name="doc_in_english">Ce document est en anglais.</string>
+
+    <!-- Buy me a coffee. -->
+    <string name="coffee">Offrez-moi un café</string>
+    <string name="coffee_why">%1$s est gratuit, sans publicité ni pistage. S’il vous simplifie la vie, vous pouvez m’offrir un café.</string>
+    <string name="coffee_code">Un code qui ouvre %1$s</string>
+    <string name="coffee_scan">Scannez-le avec un autre téléphone</string>
+
+    <!-- The credits. -->
+    <string name="credits_made_with_love">Fait avec amour pour le Mudita Kompakt</string>
+    <string name="credits_by">par David Altizer</string>
+    <string name="credits_verse">« Cherchez, et vous trouverez ;\nfrappez, et l’on\nvous ouvrira. »</string>
+    <string name="credits_verse_reference">Luc 11:9</string>
+</resources>

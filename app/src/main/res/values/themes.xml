@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Plain black-on-white window with no transitions; the desk and the settings draw the rest. -->
+    <style name="Theme.Desk" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <!-- The first frame is the app itself, not a blank preview window that the panel would draw first. -->
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+    <!-- The desk itself: the whole panel, with no status bar, as a desk display has. -->
+    <style name="Theme.Desk.Full">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

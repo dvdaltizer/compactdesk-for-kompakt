@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Czech: the words drawn on the desk's screens, and the sentences a screen reader reads out for them.
+  Percentages take a no-break space before the sign ("92 %"), as Czech writes them.
+  Times never follow "v", "z" or "k" here: those change to "ve", "ze", "ke" before some numbers, so the words are
+  "Začátek 9:00", "Konec 17:00", "Aktualizováno 15:00".
+-->
+<resources>
+
+    <!-- ===== Times and dates, shared by every screen ===== -->
+
+    <string name="time_am">dop.</string>
+    <string name="time_pm">odp.</string>
+    <string name="time_tiny_am">%1$s dop.</string>
+    <string name="time_tiny_pm">%1$s odp.</string>
+    <string name="time_today">Dnes</string>
+    <string name="time_tomorrow">Zítra</string>
+    <string name="time_yesterday">Včera</string>
+    <string name="time_date_range">%1$s – %2$s</string>
+    <plurals name="time_span_min">
+        <item quantity="one">%1$d min</item>
+        <item quantity="few">%1$d min</item>
+        <item quantity="many">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="time_span_h">
+        <item quantity="one">%1$d h</item>
+        <item quantity="few">%1$d h</item>
+        <item quantity="many">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <string name="time_span_h_min">%1$d h %2$d min</string>
+    <string name="time_in">za %1$s</string>
+
+    <!-- ===== Calendar words shared by Glance, Up next, Today, Week, Month and Work day ===== -->
+
+    <string name="cal_not_allowed_title">Kalendář není povolen</string>
+    <string name="cal_not_allowed_line">Klepněte sem a povolte aplikaci Desk číst vaše kalendáře</string>
+    <string name="cal_not_allowed_short">Kalendář není povolen. Klepnutím sem ho povolíte.</string>
+    <string name="cal_nothing_coming_up">Nic naplánováno</string>
+    <string name="cal_no_title">(Bez názvu)</string>
+    <string name="cal_on_this_phone">V tomto telefonu</string>
+    <string name="cal_when_all_day">%1$s · Celý den</string>
+    <string name="cal_when_now_until">Teď · do %1$s</string>
+    <string name="cal_when_in">Za %1$s · %2$s</string>
+    <string name="cal_when_day_time">%1$s · %2$s</string>
+    <string name="cal_day_time">%1$s %2$s</string>
+    <string name="cal_short_today">Dnes</string>
+    <string name="cal_short_tomorrow">Zítra</string>
+    <string name="cal_short_tomorrow_at">Zítra %1$s</string>
+    <string name="cal_short_now">Teď</string>
+    <string name="cal_said_not_allowed">Kalendář není povolen. Klepnutím ho povolíte.</string>
+    <string name="cal_said_not_allowed_short">Kalendář není povolen.</string>
+    <string name="cal_said_nothing">Nic naplánováno.</string>
+    <string name="cal_said_event">%1$s: %2$s</string>
+    <string name="cal_said_item">%1$s, %2$s</string>
+
+    <!-- ===== Up next: the next event, large ===== -->
+
+    <string name="upnext_empty_title">Nic naplánováno</string>
+    <string name="upnext_empty_line">Příštích šest týdnů máte v kalendářích volno</string>
+    <string name="upnext_all_day">Celý den</string>
+    <string name="upnext_said_all_day">Celý den: %1$s.</string>
+    <!-- "místo" (place) keeps the event's place in its own case, whatever it is. -->
+    <string name="upnext_said_event_at">%1$s: %2$s, místo: %3$s</string>
+
+    <!-- ===== Today: today's events in a list ===== -->
+
+    <string name="today_all_day">Celý den</string>
+    <string name="today_until">Do %1$s</string>
+    <plurals name="today_more">
+        <item quantity="one">+%1$d další</item>
+        <item quantity="few">+%1$d další</item>
+        <item quantity="many">+%1$d dalšího</item>
+        <item quantity="other">+%1$d dalších</item>
+    </plurals>
+    <string name="today_empty_title">Dnes nic</string>
+    <string name="today_empty_tomorrow">Zítra: %1$s</string>
+    <string name="today_empty_none">Zítra také nic</string>
+    <string name="today_next_all_day">Celý den · %1$s</string>
+    <string name="today_next_at">%1$s · %2$s</string>
+    <string name="today_tomorrow_label">Zítra</string>
+    <string name="today_said_empty">Dnes nic.</string>
+    <string name="today_said_tomorrow">Zítra: %1$s</string>
+    <string name="today_said_done">%1$s, %2$s, skončilo</string>
+
+    <!-- ===== Week: the next seven days ===== -->
+
+    <plurals name="week_more">
+        <item quantity="one">+%1$d další</item>
+        <item quantity="few">+%1$d další</item>
+        <item quantity="many">+%1$d dalšího</item>
+        <item quantity="other">+%1$d dalších</item>
+    </plurals>
+    <string name="week_said">Týden, %1$s.</string>
+    <!-- The day of the month with its dot, so it's read as an ordinal ("so 8.", "sobota osmého"). -->
+    <string name="week_said_day">%1$s %2$d.: %3$s</string>
+    <string name="week_said_nothing">nic</string>
+
+    <!-- ===== Month ===== -->
+
+    <string name="month_said">%1$s %2$s. Dnes je %3$s.</string>
+    <string name="month_said_next">Následuje: %1$s</string>
+
+    <!-- ===== Work day: the working day in blocks of time ===== -->
+
+    <string name="workday_starts_at">Začátek %1$s</string>
+    <plurals name="workday_blocks">
+        <item quantity="one">%1$d blok</item>
+        <item quantity="few">%1$d bloky</item>
+        <item quantity="many">%1$d bloku</item>
+        <item quantity="other">%1$d bloků</item>
+    </plurals>
+    <string name="workday_done">Pro dnešek hotovo</string>
+    <string name="workday_all_of">%1$d z %2$d</string>
+    <!-- "Hotovo 1 · zbývá 7": the first part starts the line, so it takes the capital. -->
+    <string name="workday_progress">%1$s · %2$s</string>
+    <plurals name="workday_done_count">
+        <item quantity="one">Hotovo %1$d</item>
+        <item quantity="few">Hotovo %1$d</item>
+        <item quantity="many">Hotovo %1$d</item>
+        <item quantity="other">Hotovo %1$d</item>
+    </plurals>
+    <!-- The verb agrees with the number: zbývá 1, zbývají 2 to 4, zbývá 5 and more. -->
+    <plurals name="workday_to_go_count">
+        <item quantity="one">zbývá %1$d</item>
+        <item quantity="few">zbývají %1$d</item>
+        <item quantity="many">zbývá %1$d</item>
+        <item quantity="other">zbývá %1$d</item>
+    </plurals>
+    <string name="workday_ends_at">Konec %1$s</string>
+    <string name="workday_left">Zbývá %1$s</string>
+    <string name="workday_block_at">%1$s %2$s</string>
+    <string name="workday_all_day">Celý den</string>
+    <string name="workday_focus_first">Jako první</string>
+    <string name="workday_focus_now">Teď</string>
+    <string name="workday_focus_day">Pracovní den</string>
+    <string name="workday_free_time">Volno</string>
+    <string name="workday_starts_in">Začíná za %1$s</string>
+    <string name="workday_next_item">%1$s · %2$s</string>
+    <string name="workday_next_label">Potom</string>
+    <string name="workday_said_focus">%1$s: %2$s, %3$s.</string>
+    <string name="workday_said_next">Potom: %1$s.</string>
+    <string name="workday_said_free">volno</string>
+    <string name="workday_said_block">%1$s: %2$s</string>
+    <string name="workday_said_block_done">%1$s: %2$s, hotovo</string>
+    <string name="workday_said_block_now">%1$s: %2$s, teď, %3$s</string>
+
+    <!-- ===== Dial: the clock face with the day in a small window at three ===== -->
+
+    <string name="dial_window">%1$s %2$d</string>
+
+    <!-- ===== World clocks ===== -->
+
+    <string name="world_today">Dnes</string>
+    <string name="world_tomorrow">Zítra</string>
+    <string name="world_yesterday">Včera</string>
+    <string name="world_note">%1$s · %2$s</string>
+    <string name="world_offset_hours">%1$s h</string>
+    <string name="world_empty_title">Žádná města</string>
+    <string name="world_empty_line">Přidejte je v Nastavení</string>
+
+    <!-- ===== Year: the year as dots ===== -->
+
+    <plurals name="year_left">
+        <item quantity="one">Zbývá %1$d den</item>
+        <item quantity="few">Zbývají %1$d dny</item>
+        <item quantity="many">Zbývá %1$d dne</item>
+        <item quantity="other">Zbývá %1$d dní</item>
+    </plurals>
+    <string name="year_gone">Uplynulo %1$d %%</string>
+    <string name="year_said">Rok %1$d: %2$s, %3$s.</string>
+    <plurals name="year_said_left">
+        <item quantity="one">zbývá %1$d den</item>
+        <item quantity="few">zbývají %1$d dny</item>
+        <item quantity="many">zbývá %1$d dne</item>
+        <item quantity="other">zbývá %1$d dní</item>
+    </plurals>
+    <plurals name="year_said_gone">
+        <item quantity="one">uplynulo %1$d procento</item>
+        <item quantity="few">uplynula %1$d procenta</item>
+        <item quantity="many">uplynulo %1$d procenta</item>
+        <item quantity="other">uplynulo %1$d procent</item>
+    </plurals>
+
+    <!-- ===== Countdown: days to go to one date ===== -->
+
+    <string name="countdown_today">Dnes</string>
+    <!-- Under the large number: "24 dní zbývá". -->
+    <plurals name="countdown_to_go">
+        <item quantity="one">den zbývá</item>
+        <item quantity="few">dny zbývají</item>
+        <item quantity="many">dne zbývá</item>
+        <item quantity="other">dní zbývá</item>
+    </plurals>
+    <!-- Under the large number: "5 dní uplynulo". -->
+    <plurals name="countdown_ago">
+        <item quantity="one">den uplynul</item>
+        <item quantity="few">dny uplynuly</item>
+        <item quantity="many">dne uplynulo</item>
+        <item quantity="other">dní uplynulo</item>
+    </plurals>
+    <string name="countdown_said">%1$s, %2$s: %3$s</string>
+    <string name="countdown_said_today">dnes</string>
+    <plurals name="countdown_said_to_go">
+        <item quantity="one">zbývá %1$d den</item>
+        <item quantity="few">zbývají %1$d dny</item>
+        <item quantity="many">zbývá %1$d dne</item>
+        <item quantity="other">zbývá %1$d dní</item>
+    </plurals>
+    <plurals name="countdown_said_ago">
+        <item quantity="one">před %1$d dnem</item>
+        <item quantity="few">před %1$d dny</item>
+        <item quantity="many">před %1$d dne</item>
+        <item quantity="other">před %1$d dny</item>
+    </plurals>
+
+    <!-- ===== Weather ===== -->
+
+    <!-- Czech forecasts' own words: jasno, skoro jasno, polojasno, zataženo. -->
+    <string name="weather_sunny">Slunečno</string>
+    <string name="weather_clear">Jasno</string>
+    <string name="weather_mostly_sunny">Skoro jasno</string>
+    <string name="weather_mostly_clear">Skoro jasno</string>
+    <string name="weather_partly_cloudy">Polojasno</string>
+    <string name="weather_cloudy">Zataženo</string>
+    <string name="weather_fog">Mlha</string>
+    <string name="weather_drizzle">Mrholení</string>
+    <string name="weather_freezing_drizzle">Mrznoucí mrholení</string>
+    <string name="weather_light_rain">Slabý déšť</string>
+    <string name="weather_rain">Déšť</string>
+    <string name="weather_heavy_rain">Silný déšť</string>
+    <string name="weather_freezing_rain">Mrznoucí déšť</string>
+    <string name="weather_light_snow">Slabé sněžení</string>
+    <string name="weather_snow">Sněžení</string>
+    <string name="weather_heavy_snow">Silné sněžení</string>
+    <string name="weather_snow_grains">Sněhová zrna</string>
+    <string name="weather_showers">Přeháňky</string>
+    <string name="weather_heavy_showers">Silné přeháňky</string>
+    <string name="weather_snow_showers">Sněhové přeháňky</string>
+    <string name="weather_thunderstorms">Bouřky</string>
+    <string name="weather_storms_hail">Bouřky s kroupami</string>
+    <string name="weather_feels_like">Pocitově %1$s</string>
+    <string name="weather_high_low">Max. %1$s · Min. %2$s</string>
+    <string name="glance_high_low">Max %1$s · Min %2$s</string>
+    <string name="weather_tomorrow">Zítra</string>
+    <string name="weather_rain_chance">%1$d %%</string>
+    <string name="weather_from">Aktualizováno %1$s</string>
+    <string name="weather_from_day">Aktualizováno %1$s %2$s</string>
+    <string name="weather_no_place_title">Chybí nastavení</string>
+    <string name="weather_no_place_line">Klepněte sem a vyberte své město</string>
+    <string name="weather_waiting_title">Zatím bez předpovědi</string>
+    <string name="weather_waiting_line">Načte se, až bude telefon online</string>
+    <string name="weather_said_no_place">Počasí. Chybí nastavení: klepnutím vyberete své město.</string>
+    <!-- The town's name stays as it is ("Počasí, Praha"), so it needs no case ending. -->
+    <string name="weather_said_waiting">Počasí, %1$s. Zatím bez předpovědi.</string>
+    <string name="weather_said">Počasí, %1$s: %2$s, %3$s.</string>
+
+    <!-- ===== Moon ===== -->
+
+    <string name="moon_phase_new">Nov</string>
+    <string name="moon_phase_waxing_crescent">Dorůstající srpek</string>
+    <string name="moon_phase_first_quarter">První čtvrť</string>
+    <string name="moon_phase_waxing_gibbous">Dorůstající Měsíc</string>
+    <string name="moon_phase_full">Úplněk</string>
+    <string name="moon_phase_waning_gibbous">Ubývající Měsíc</string>
+    <string name="moon_phase_last_quarter">Poslední čtvrť</string>
+    <string name="moon_phase_waning_crescent">Ubývající srpek</string>
+    <string name="moon_lit">Osvětleno %1$d %%</string>
+    <!-- The participle agrees with the number: osvětleno 1 procento, osvětlena 3 procenta, osvětleno 5 procent. -->
+    <plurals name="moon_said_lit">
+        <item quantity="one">%1$s, osvětleno %2$d procento.</item>
+        <item quantity="few">%1$s, osvětlena %2$d procenta.</item>
+        <item quantity="many">%1$s, osvětleno %2$d procenta.</item>
+        <item quantity="other">%1$s, osvětleno %2$d procent.</item>
+    </plurals>
+    <string name="moon_said_sun">Východ slunce %1$s, západ slunce %2$s.</string>
+
+    <!-- ===== Verse ===== -->
+
+    <string name="verse_none">Dnes žádný verš</string>
+    <string name="verse_said_none">Dnes žádný verš.</string>
+
+    <!-- ===== Photo ===== -->
+
+    <string name="photo_not_allowed_title">Fotky nejsou povoleny</string>
+    <string name="photo_not_allowed_line">Klepněte sem a povolte aplikaci Desk zobrazovat vaše fotky</string>
+    <string name="photo_empty_title">Žádné fotky</string>
+    <string name="photo_empty_line">Klepněte sem a vyberte složku</string>
+    <string name="photo_folder_unnamed">Fotky</string>
+    <string name="photo_said_not_allowed">Fotky nejsou povoleny. Klepnutím je povolíte.</string>
+    <string name="photo_said_empty">Žádné fotky. Klepnutím vyberete složku.</string>
+    <string name="photo_said">Fotka.</string>
+
+    <!-- ===== The bars over the desk (shown after a tap) ===== -->
+
+    <string name="bar_leave">Odejít od stolu</string>
+    <string name="bar_settings">Nastavení</string>
+    <string name="bar_previous">Předchozí obrazovka</string>
+    <string name="bar_next">Další obrazovka</string>
+    <string name="bar_screen_of">Obrazovka %1$d z %2$d</string>
+</resources>

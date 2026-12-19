@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Desk's words in Settings and About, in American English. Each language has its own copy in values-<code>/strings.xml.
+  The words drawn on the desk's screens are in strings_art.xml. Notes for translators are in the comments.
+  Rules: plain and natural, the way Mudita's own software says it in that language; no em dashes, no semicolons;
+  a screen's title holds about 20 letters, a big button about 26.
+-->
+<resources>
+    <!-- Under the icon on the phone's app screen. Kept short. -->
+    <string name="app_name" translatable="false">Desk</string>
+
+    <!-- The screens' names, in Settings and on the desk's top bar. -->
+    <string name="face_glance">Glance</string>
+    <string name="face_bigtime">Big time</string>
+    <string name="face_dial">Dial</string>
+    <string name="face_dotdial">Dot dial</string>
+    <!-- The clock that tells the time in words ("It's twenty to eleven"). -->
+    <string name="face_words">Words</string>
+    <!-- A clock drawn like a flip clock's cards. -->
+    <string name="face_flip">Flip</string>
+    <!-- A clock drawn in big dots, like a dot-matrix sign. -->
+    <string name="face_dots">Dots</string>
+    <string name="face_world">World clocks</string>
+    <string name="face_upnext">Up next</string>
+    <string name="face_today">Today</string>
+    <!-- The working day shown in blocks of time. -->
+    <string name="face_workday">Work day</string>
+    <string name="face_week">Week</string>
+    <string name="face_month">Month</string>
+    <!-- The whole year drawn as dots, one a day. -->
+    <string name="face_year">Year</string>
+    <string name="face_countdown">Countdown</string>
+    <string name="face_weather">Weather</string>
+    <string name="face_moon">Moon</string>
+    <!-- A Bible verse for the day. -->
+    <string name="face_verse">Verse</string>
+    <string name="face_photo">Photo</string>
+
+    <!-- The headings the screens are listed under in Settings. -->
+    <string name="group_clocks">Clocks</string>
+    <string name="group_calendar">Calendar</string>
+    <string name="group_days">Counting days</string>
+    <string name="group_sky">Weather and sky</string>
+    <string name="group_pictures">Words and pictures</string>
+
+    <!-- Read out by a screen reader for a list's page turns. -->
+    <string name="page_previous">Previous page</string>
+    <string name="page_next">Next page</string>
+    <!-- Desk's name in Mudita's InkApps store and on About. A product name: never translated. -->
+    <string name="store_name" translatable="false">CompactDesk</string>
+    <string name="made_by_value" translatable="false">Slow Pixels (David Altizer)</string>
+    <string name="support_email" translatable="false">david@slowpixels.com</string>
+    <string name="coffee_address" translatable="false">slowpixels.com/coffee</string>
+
+    <!-- Read out by a screen reader. -->
+    <string name="back">Back</string>
+    <string name="stop_choosing">Stop choosing</string>
+    <string name="close">Close</string>
+    <!-- The desk's screen-reader actions. -->
+    <string name="desk_next">Next screen</string>
+    <string name="desk_previous">Previous screen</string>
+    <string name="settings">Settings</string>
+
+    <!-- Buttons. -->
+    <string name="save">Save</string>
+    <!-- Lets Desk read the phone's calendars (Android then asks). -->
+    <string name="allow">Allow</string>
+
+    <!-- Settings' first screen. Each row: a label on the left, its value on the right. -->
+    <string name="screens">Screens</string>
+    <!-- How many of the screens are on: "19 of 19 on". -->
+    <string name="screens_on_of">%1$d of %2$d on</string>
+    <!-- A screen in the list of screens: shown on the desk or not. -->
+    <string name="screen_on">On</string>
+    <string name="screen_off">Off</string>
+    <!-- Which way up the phone stands on the desk. -->
+    <string name="turning">Turning</string>
+    <string name="turning_upright">Upright</string>
+    <!-- The phone lying on its long side, its charging cord coming out on the left. -->
+    <string name="turning_cord_left">On its side, cord on the left</string>
+    <string name="turning_cord_right">On its side, cord on the right</string>
+    <string name="turning_upside_down">Upside down</string>
+    <!-- The same, short, for the value beside "Turning" (room for about 14 letters). -->
+    <string name="turning_cord_left_short">Cord on the left</string>
+    <string name="turning_cord_right_short">Cord on the right</string>
+    <!-- How often the desk moves on to the next screen by itself. -->
+    <string name="cycle">Change screens</string>
+    <string name="cycle_never">Never</string>
+    <string name="cycle_5">Every 5 minutes</string>
+    <string name="cycle_15">Every 15 minutes</string>
+    <string name="cycle_30">Every 30 minutes</string>
+    <string name="cycle_60">Every hour</string>
+    <!-- The same, short, for the value beside "Change screens". -->
+    <string name="cycle_5_short">5 min</string>
+    <string name="cycle_15_short">15 min</string>
+    <string name="cycle_30_short">30 min</string>
+    <string name="cycle_60_short">Hourly</string>
+    <!-- Whether the screen stays on while the desk shows. -->
+    <string name="stay_on">Screen stays on</string>
+    <string name="stay_on_always">Always</string>
+    <string name="stay_on_charging">While charging</string>
+    <!-- Short, for the value beside "Screen stays on". -->
+    <string name="stay_on_charging_short">Charging</string>
+    <string name="stay_on_note">Off the charger, the phone goes to sleep after its usual time.</string>
+    <!-- The town the weather and the sun's times are for. -->
+    <string name="town">Town</string>
+    <string name="not_set">Not set</string>
+    <string name="calendars">Calendars</string>
+    <!-- Desk may not read the phone's calendars (or its photos) yet. -->
+    <string name="not_allowed">Not allowed</string>
+    <!-- All of the phone's calendars show on the desk. -->
+    <string name="calendars_all">All</string>
+    <string name="calendars_some">Some</string>
+    <!-- "3 of 5": how many calendars show, of all of them. -->
+    <string name="calendars_some_of">%1$d of %2$d</string>
+    <string name="about">About</string>
+
+    <!-- One screen's page in Settings. -->
+    <!-- The header button that shows this screen on the desk now. Short (room for about 8 letters). -->
+    <string name="face_show">Show</string>
+    <!-- Read out for the preview picture: "How Moon looks". -->
+    <string name="face_preview">How %1$s looks</string>
+    <!-- Tabs over the preview: the screen drawn for an upright phone, or for one on its side. -->
+    <string name="face_upright">Upright</string>
+    <string name="face_sideways">On its side</string>
+    <string name="face_show_on_desk">Show on the desk</string>
+    <string name="world_add">Add a city</string>
+    <!-- The hint in the city search box. -->
+    <string name="world_city_hint">City</string>
+    <string name="world_remove">Remove</string>
+    <!-- Asked before a city comes off the world clocks: "Remove London?" -->
+    <string name="world_remove_title">Remove %1$s?</string>
+    <!-- The countdown: what it counts down to, and when. -->
+    <string name="countdown_name">Name</string>
+    <string name="countdown_date">Date</string>
+    <!-- The hint in the countdown's name box. -->
+    <string name="countdown_name_hint">What you’re counting down to</string>
+    <!-- The countdown's name until someone chooses one. -->
+    <string name="countdown_christmas">Christmas</string>
+    <string name="countdown_next_christmas">Next Christmas</string>
+    <string name="countdown_month">Month</string>
+    <string name="countdown_day">Day</string>
+    <string name="countdown_year">Year</string>
+    <!-- Read out for the ▼ and ▲ keys beside "Month", "Day" or "Year": "Earlier month". -->
+    <string name="step_earlier">Earlier %1$s</string>
+    <string name="step_later">Later %1$s</string>
+    <!-- The temperature scale. -->
+    <string name="temperature">Temperature</string>
+    <string name="temperature_f">Fahrenheit, °F</string>
+    <string name="temperature_c">Celsius, °C</string>
+    <!-- Work day: the working day shown in blocks. -->
+    <string name="work_focus">One task at a time</string>
+    <string name="work_start">Day starts</string>
+    <string name="work_end">Day ends</string>
+    <string name="work_blocks">Blocks</string>
+    <string name="work_block_30">Half an hour</string>
+    <string name="work_block_60">An hour</string>
+    <string name="work_block_90">An hour and a half</string>
+    <string name="work_block_120">Two hours</string>
+    <!-- Short, for the value beside "Blocks". -->
+    <string name="work_block_30_short">Half hour</string>
+    <string name="work_block_60_short">Hour</string>
+    <string name="work_block_90_short">1½ hours</string>
+    <string name="work_block_120_short">2 hours</string>
+    <!-- The Bible the verse of the day is read in. -->
+    <string name="verse_translation">Translation</string>
+    <!-- Photo: which folder of photos, how often a new one shows. -->
+    <string name="photo_folder">Folder</string>
+    <string name="photo_all">All photos</string>
+    <string name="photo_every">Change photo</string>
+    <string name="photo_every_15">Every 15 minutes</string>
+    <string name="photo_every_60">Every hour</string>
+    <string name="photo_every_180">Every 3 hours</string>
+    <string name="photo_every_day">Every day</string>
+    <!-- Short, for the value beside "Change photo". -->
+    <string name="photo_every_15_short">15 min</string>
+    <string name="photo_every_60_short">Hourly</string>
+    <string name="photo_every_180_short">3 hours</string>
+    <string name="photo_every_day_short">Daily</string>
+    <!-- Crop the photo to fill the screen, or show it whole with white round it. -->
+    <string name="photo_fill">Fill the screen</string>
+    <string name="photo_time">Time under the photo</string>
+    <!-- A folder's photo count. -->
+    <plurals name="photos">
+        <item quantity="one">%1$d photo</item>
+        <item quantity="other">%1$d photos</item>
+    </plurals>
+    <string name="photo_none">No photos yet</string>
+    <string name="photo_none_line">Photos you take or save on this phone will show here.</string>
+
+    <!-- Choosing the town. -->
+    <string name="town_hint">Town or city</string>
+    <string name="town_looking">Looking…</string>
+    <string name="town_offline">Offline. Try again with the internet on.</string>
+    <string name="town_none">No towns found</string>
+    <string name="town_note">For the weather and the sun’s times. Only the town’s position is sent, to Open-Meteo.</string>
+
+    <!-- Choosing which calendars show. Read out for each calendar: shown on the desk or hidden. -->
+    <string name="calendar_shown">Shown</string>
+    <string name="calendar_hidden">Hidden</string>
+    <string name="calendars_not_allowed">Calendar not allowed</string>
+    <string name="calendars_only_reads">Desk only reads your calendars. It never changes them.</string>
+    <string name="calendars_none">No calendars yet</string>
+    <string name="calendars_none_line">CompactCalendar or DAVx⁵ can add some to this phone.</string>
+
+    <!-- About. Each fact: a small bold label over its value. -->
+    <string name="about_app">App</string>
+    <string name="about_version">Version</string>
+    <string name="about_made_by">Made by</string>
+    <string name="about_questions">Questions</string>
+    <string name="about_privacy">Privacy</string>
+    <string name="about_privacy_value">No accounts, no ads, no tracking. Desk goes online only for your town’s weather.</string>
+    <!-- The documents About shows in full. The row's name, and its screen's shorter title (room for about 20 letters). -->
+    <string name="doc_privacy">Privacy policy</string>
+    <string name="doc_privacy_title">Privacy policy</string>
+    <string name="doc_terms">Terms of use</string>
+    <string name="doc_terms_title">Terms of use</string>
+    <string name="doc_licences">Open-source licences</string>
+    <string name="doc_licences_title">Licences</string>
+    <!-- The first line of each document in any language but English. -->
+    <string name="doc_in_english">This document is in English.</string>
+
+    <!-- Buy me a coffee, from About. -->
+    <string name="coffee">Buy me a coffee</string>
+    <!-- %1$s is the app's name, CompactDesk. -->
+    <string name="coffee_why">%1$s is free, with no ads or tracking. If it makes your days a little better, you can buy me a coffee.</string>
+    <!-- Read out for the QR code: "A code for slowpixels.com/coffee". -->
+    <string name="coffee_code">A code for %1$s</string>
+    <string name="coffee_scan">Scan it with another phone</string>
+
+    <!-- The credits at the end of About, centred. -->
+    <string name="credits_made_with_love">Made with love for the Mudita Kompakt</string>
+    <string name="credits_by">by David Altizer</string>
+    <!-- Luke 11:9. Copy it from a Bible that language's churches know, don't translate it afresh. -->
+    <string name="credits_verse">“Seek and you will find;\nknock and the door\nwill be opened to you.”</string>
+    <string name="credits_verse_reference">Luke 11:9</string>
+</resources>

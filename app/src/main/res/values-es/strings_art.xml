@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Español: las palabras que se dibujan en las pantallas de Desk y lo que lee en voz alta el lector de pantalla.
+  Tú (informal), como el software de Mudita. Los nombres de días y meses los pone Android.
+-->
+<resources>
+
+    <!-- ===== Times and dates, shared by every screen ===== -->
+
+    <!-- The RAE's "a. m." and "p. m.", as Android writes them in Spanish, with a no-break space so they never split. -->
+    <string name="time_am">a. m.</string>
+    <string name="time_pm">p. m.</string>
+    <string name="time_tiny_am">%1$sa</string>
+    <string name="time_tiny_pm">%1$sp</string>
+    <string name="time_today">Hoy</string>
+    <string name="time_tomorrow">Mañana</string>
+    <string name="time_yesterday">Ayer</string>
+    <string name="time_date_range">%1$s – %2$s</string>
+    <plurals name="time_span_min">
+        <item quantity="one">%1$d min</item>
+        <item quantity="many">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <plurals name="time_span_h">
+        <item quantity="one">%1$d h</item>
+        <item quantity="many">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <string name="time_span_h_min">%1$d h %2$d min</string>
+    <string name="time_in">en %1$s</string>
+
+    <!-- ===== Calendar words shared by Glance, Up next, Today, Week, Month and Work day ===== -->
+
+    <string name="cal_not_allowed_title">Sin acceso al calendario</string>
+    <string name="cal_not_allowed_line">Toca aquí para que Desk pueda leer tus calendarios</string>
+    <string name="cal_not_allowed_short">Sin acceso al calendario. Toca aquí para permitirlo.</string>
+    <string name="cal_nothing_coming_up">Sin eventos próximos</string>
+    <string name="cal_no_title">(Sin título)</string>
+    <string name="cal_on_this_phone">En este teléfono</string>
+    <string name="cal_when_all_day">%1$s · Todo el día</string>
+    <!-- No "las" before the time: %1$s may be a weekday and a time, and "la una" would need "la". -->
+    <string name="cal_when_now_until">Ahora · hasta %1$s</string>
+    <string name="cal_when_in">En %1$s · %2$s</string>
+    <string name="cal_when_day_time">%1$s · %2$s</string>
+    <string name="cal_day_time">%1$s %2$s</string>
+    <string name="cal_short_today">Hoy</string>
+    <string name="cal_short_tomorrow">Mañana</string>
+    <string name="cal_short_tomorrow_at">Mañana %1$s</string>
+    <string name="cal_short_now">Ahora</string>
+    <string name="cal_said_not_allowed">Sin acceso al calendario. Toca para permitirlo.</string>
+    <string name="cal_said_not_allowed_short">Sin acceso al calendario.</string>
+    <string name="cal_said_nothing">No hay eventos próximos.</string>
+    <string name="cal_said_event">%1$s: %2$s</string>
+    <string name="cal_said_item">%1$s, %2$s</string>
+
+    <!-- ===== Up next: the next event, large ===== -->
+
+    <string name="upnext_empty_title">Sin eventos próximos</string>
+    <string name="upnext_empty_line">Tus calendarios están libres las próximas seis semanas</string>
+    <string name="upnext_all_day">Todo el día</string>
+    <string name="upnext_said_all_day">Todo el día: %1$s.</string>
+    <string name="upnext_said_event_at">%1$s: %2$s, en %3$s</string>
+
+    <!-- ===== Today: today's events in a list ===== -->
+
+    <string name="today_all_day">Todo el día</string>
+    <string name="today_until">Hasta %1$s</string>
+    <plurals name="today_more">
+        <item quantity="one">+%1$d más</item>
+        <item quantity="many">+%1$d más</item>
+        <item quantity="other">+%1$d más</item>
+    </plurals>
+    <string name="today_empty_title">Nada para hoy</string>
+    <string name="today_empty_tomorrow">Mañana: %1$s</string>
+    <string name="today_empty_none">Mañana tampoco hay nada</string>
+    <string name="today_next_all_day">Todo el día · %1$s</string>
+    <string name="today_next_at">%1$s · %2$s</string>
+    <string name="today_tomorrow_label">Mañana</string>
+    <string name="today_said_empty">Nada para hoy.</string>
+    <string name="today_said_tomorrow">Mañana: %1$s</string>
+    <string name="today_said_done">%1$s, %2$s, terminado</string>
+
+    <!-- ===== Week: the next seven days ===== -->
+
+    <plurals name="week_more">
+        <item quantity="one">+%1$d más</item>
+        <item quantity="many">+%1$d más</item>
+        <item quantity="other">+%1$d más</item>
+    </plurals>
+    <string name="week_said">Semana, %1$s.</string>
+    <string name="week_said_day">%1$s %2$d: %3$s</string>
+    <string name="week_said_nothing">nada</string>
+
+    <!-- ===== Month ===== -->
+
+    <string name="month_said">%1$s de %2$s. Hoy es %3$s.</string>
+    <string name="month_said_next">Próximos eventos: %1$s</string>
+
+    <!-- ===== Work day: the working day in blocks of time ===== -->
+
+    <!-- "Inicio:" and "Fin:" rather than "a las", which would be wrong at one o'clock ("a la una"). -->
+    <string name="workday_starts_at">Inicio: %1$s</string>
+    <plurals name="workday_blocks">
+        <item quantity="one">%1$d bloque</item>
+        <item quantity="many">%1$d bloques</item>
+        <item quantity="other">%1$d bloques</item>
+    </plurals>
+    <string name="workday_done">Jornada terminada</string>
+    <string name="workday_all_of">%1$d de %2$d</string>
+    <string name="workday_progress">%1$s · %2$s</string>
+    <plurals name="workday_done_count">
+        <item quantity="one">%1$d hecho</item>
+        <item quantity="many">%1$d hechos</item>
+        <item quantity="other">%1$d hechos</item>
+    </plurals>
+    <plurals name="workday_to_go_count">
+        <item quantity="one">queda %1$d</item>
+        <item quantity="many">quedan %1$d</item>
+        <item quantity="other">quedan %1$d</item>
+    </plurals>
+    <string name="workday_ends_at">Fin: %1$s</string>
+    <!-- "Termina en 25 min" rather than "Quedan 25 min", which would be wrong at "1 min" and "1 h" (a plain string, not a plural). -->
+    <string name="workday_left">Termina en %1$s</string>
+    <string name="workday_block_at">%1$s %2$s</string>
+    <string name="workday_all_day">Todo el día</string>
+    <string name="workday_focus_first">Para empezar</string>
+    <string name="workday_focus_now">Ahora</string>
+    <string name="workday_focus_day">Jornada laboral</string>
+    <string name="workday_free_time">Tiempo libre</string>
+    <string name="workday_starts_in">Empieza en %1$s</string>
+    <string name="workday_next_item">%1$s · %2$s</string>
+    <string name="workday_next_label">Después</string>
+    <string name="workday_said_focus">%1$s: %2$s, %3$s.</string>
+    <string name="workday_said_next">Después: %1$s.</string>
+    <string name="workday_said_free">libre</string>
+    <string name="workday_said_block">%1$s: %2$s</string>
+    <string name="workday_said_block_done">%1$s: %2$s, terminado</string>
+    <string name="workday_said_block_now">%1$s: %2$s, ahora, %3$s</string>
+
+    <!-- ===== Dial ===== -->
+
+    <string name="dial_window">%1$s %2$d</string>
+
+    <!-- ===== World clocks ===== -->
+
+    <string name="world_today">Hoy</string>
+    <string name="world_tomorrow">Mañana</string>
+    <string name="world_yesterday">Ayer</string>
+    <string name="world_note">%1$s · %2$s</string>
+    <string name="world_offset_hours">%1$s h</string>
+    <string name="world_empty_title">Sin ciudades</string>
+    <string name="world_empty_line">Añade alguna en Ajustes</string>
+
+    <!-- ===== Year: the year as dots ===== -->
+
+    <plurals name="year_left">
+        <item quantity="one">Queda %1$d día</item>
+        <item quantity="many">Quedan %1$d días</item>
+        <item quantity="other">Quedan %1$d días</item>
+    </plurals>
+    <string name="year_gone">%1$d%% transcurrido</string>
+    <string name="year_said">%1$d: %2$s, %3$s.</string>
+    <plurals name="year_said_left">
+        <item quantity="one">queda %1$d día</item>
+        <item quantity="many">quedan %1$d días</item>
+        <item quantity="other">quedan %1$d días</item>
+    </plurals>
+    <plurals name="year_said_gone">
+        <item quantity="one">ha pasado el %1$d por ciento</item>
+        <item quantity="many">ha pasado el %1$d por ciento</item>
+        <item quantity="other">ha pasado el %1$d por ciento</item>
+    </plurals>
+
+    <!-- ===== Countdown: days to go to one date ===== -->
+
+    <string name="countdown_today">Hoy</string>
+    <plurals name="countdown_to_go">
+        <item quantity="one">día restante</item>
+        <item quantity="many">días restantes</item>
+        <item quantity="other">días restantes</item>
+    </plurals>
+    <plurals name="countdown_ago">
+        <item quantity="one">día atrás</item>
+        <item quantity="many">días atrás</item>
+        <item quantity="other">días atrás</item>
+    </plurals>
+    <string name="countdown_said">%1$s, %2$s: %3$s</string>
+    <string name="countdown_said_today">hoy</string>
+    <plurals name="countdown_said_to_go">
+        <item quantity="one">falta %1$d día</item>
+        <item quantity="many">faltan %1$d días</item>
+        <item quantity="other">faltan %1$d días</item>
+    </plurals>
+    <plurals name="countdown_said_ago">
+        <item quantity="one">hace %1$d día</item>
+        <item quantity="many">hace %1$d días</item>
+        <item quantity="other">hace %1$d días</item>
+    </plurals>
+
+    <!-- ===== Weather ===== -->
+
+    <string name="weather_sunny">Soleado</string>
+    <string name="weather_clear">Despejado</string>
+    <string name="weather_mostly_sunny">Poco nuboso</string>
+    <string name="weather_mostly_clear">Casi despejado</string>
+    <string name="weather_partly_cloudy">Nubes y claros</string>
+    <string name="weather_cloudy">Nublado</string>
+    <string name="weather_fog">Niebla</string>
+    <string name="weather_drizzle">Llovizna</string>
+    <string name="weather_freezing_drizzle">Llovizna helada</string>
+    <string name="weather_light_rain">Lluvia débil</string>
+    <string name="weather_rain">Lluvia</string>
+    <string name="weather_heavy_rain">Lluvia intensa</string>
+    <string name="weather_freezing_rain">Lluvia helada</string>
+    <string name="weather_light_snow">Nieve débil</string>
+    <string name="weather_snow">Nieve</string>
+    <string name="weather_heavy_snow">Nevada intensa</string>
+    <string name="weather_snow_grains">Granos de nieve</string>
+    <string name="weather_showers">Chubascos</string>
+    <string name="weather_heavy_showers">Chubascos fuertes</string>
+    <string name="weather_snow_showers">Chubascos de nieve</string>
+    <string name="weather_thunderstorms">Tormentas</string>
+    <string name="weather_storms_hail">Tormenta con granizo</string>
+    <string name="weather_feels_like">Sensación %1$s</string>
+    <string name="weather_high_low">Máx. %1$s · Mín. %2$s</string>
+    <string name="glance_high_low">Máx. %1$s · Mín. %2$s</string>
+    <string name="weather_tomorrow">Mañana</string>
+    <string name="weather_rain_chance">%1$d%%</string>
+    <string name="weather_from">Actualizado: %1$s</string>
+    <string name="weather_from_day">Actualizado: %1$s %2$s</string>
+    <string name="weather_no_place_title">Sin configurar</string>
+    <string name="weather_no_place_line">Toca aquí para elegir tu ciudad</string>
+    <string name="weather_waiting_title">Aún no hay previsión</string>
+    <string name="weather_waiting_line">Llegará cuando el teléfono tenga conexión</string>
+    <string name="weather_said_no_place">El tiempo. Sin configurar: toca para elegir tu ciudad.</string>
+    <string name="weather_said_waiting">El tiempo en %1$s. Aún no hay previsión.</string>
+    <string name="weather_said">El tiempo en %1$s: %2$s, %3$s.</string>
+
+    <!-- ===== Moon ===== -->
+
+    <string name="moon_phase_new">Luna nueva</string>
+    <string name="moon_phase_waxing_crescent">Luna creciente</string>
+    <string name="moon_phase_first_quarter">Cuarto creciente</string>
+    <string name="moon_phase_waxing_gibbous">Gibosa creciente</string>
+    <string name="moon_phase_full">Luna llena</string>
+    <string name="moon_phase_waning_gibbous">Gibosa menguante</string>
+    <string name="moon_phase_last_quarter">Cuarto menguante</string>
+    <string name="moon_phase_waning_crescent">Luna menguante</string>
+    <string name="moon_lit">%1$d%% iluminada</string>
+    <plurals name="moon_said_lit">
+        <item quantity="one">%1$s, iluminada al %2$d por ciento.</item>
+        <item quantity="many">%1$s, iluminada al %2$d por ciento.</item>
+        <item quantity="other">%1$s, iluminada al %2$d por ciento.</item>
+    </plurals>
+    <string name="moon_said_sun">Salida del sol: %1$s. Puesta del sol: %2$s.</string>
+
+    <!-- ===== Verse ===== -->
+
+    <string name="verse_none">Hoy no hay versículo</string>
+    <string name="verse_said_none">Hoy no hay versículo.</string>
+
+    <!-- ===== Photo ===== -->
+
+    <string name="photo_not_allowed_title">Sin acceso a las fotos</string>
+    <string name="photo_not_allowed_line">Toca aquí para que Desk pueda mostrar tus fotos</string>
+    <string name="photo_empty_title">Aquí no hay fotos</string>
+    <string name="photo_empty_line">Toca aquí para elegir una carpeta</string>
+    <string name="photo_folder_unnamed">Fotos</string>
+    <string name="photo_said_not_allowed">Sin acceso a las fotos. Toca para permitirlo.</string>
+    <string name="photo_said_empty">Aquí no hay fotos. Toca para elegir una carpeta.</string>
+    <string name="photo_said">Una foto.</string>
+
+    <!-- ===== The bars over the desk (shown after a tap) ===== -->
+
+    <string name="bar_leave">Salir de Desk</string>
+    <string name="bar_settings">Ajustes</string>
+    <string name="bar_previous">Pantalla anterior</string>
+    <string name="bar_next">Pantalla siguiente</string>
+    <string name="bar_screen_of">Pantalla %1$d de %2$d</string>
+</resources>

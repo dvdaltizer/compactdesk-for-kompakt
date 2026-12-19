@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  The words drawn on the desk's screens, and the sentences a screen reader reads out for them, in American English.
+  Each language has its own copy in values-<code>/strings_art.xml. The screens' titles (Up next, Moon, Weather…) are in
+  strings.xml.
+
+  For translators:
+  - The desk is a 480 × 800 E Ink screen, used upright or on its side, read from across a desk. Room is given below in
+    letters of that line's type; longer words are cut short with "…", so keep to the room where you can.
+  - Placeholders: %1$s, %2$s are words or times put in by the app, %1$d, %2$d are numbers. Move them wherever your
+    language needs them, but keep every one.
+  - Plurals: give every form your language needs (Polish and Czech: one, few, many, other).
+  - Dates, weekday and month names come from the phone itself, already in your language. Times are written "9 AM",
+    "9:30 AM" or "09:00", as the phone's 24-hour setting says.
+  - The time in words ("It's just after twenty to eleven") isn't here: each language has its own small code file, see
+    model/TimeWords.kt.
+  - Rules: plain and natural, the way Mudita's own software says it; no em dashes, no semicolons. Keep the middle dot
+    "·" and the en dash "–" where the English has them: they're how the screens separate things.
+-->
+<resources>
+
+    <!-- ===== Times and dates, shared by every screen ===== -->
+
+    <!-- After a time on the 12-hour clock: "10:42 AM". Shown large on clocks, so keep it short (2 to 4 letters). -->
+    <string name="time_am">AM</string>
+    <!-- After a time on the 12-hour clock: "10:42 PM". Shown large on clocks, so keep it short (2 to 4 letters). -->
+    <string name="time_pm">PM</string>
+    <!-- The Week screen's tightest morning time, beside an event: %1$s is "9" or "6:30". Keep it as short as you can. -->
+    <string name="time_tiny_am">%1$sa</string>
+    <!-- The Week screen's tightest afternoon time, beside an event: %1$s is "9" or "6:30". Keep it as short as you can. -->
+    <string name="time_tiny_pm">%1$sp</string>
+    <!-- A day's name for today, beside an event's time ("Today · 9 AM") or a moon phase. -->
+    <string name="time_today">Today</string>
+    <!-- A day's name for tomorrow, beside an event's time ("Tomorrow · 9 AM") or a moon phase. -->
+    <string name="time_tomorrow">Tomorrow</string>
+    <!-- A day's name for yesterday, beside an event's time. -->
+    <string name="time_yesterday">Yesterday</string>
+    <!-- A week's days in the Week screen's title when they run into a new year: %1$s and %2$s are short dates ("Dec 29", "Jan 4"). -->
+    <string name="time_date_range">%1$s – %2$s</string>
+    <!-- A stretch of minutes, short: "25 min". Use the short form that doesn't change with the number, if there is one. -->
+    <plurals name="time_span_min">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <!-- A stretch of whole hours, short: "3 h". Use the short form that doesn't change with the number, if there is one. -->
+    <plurals name="time_span_h">
+        <item quantity="one">%1$d h</item>
+        <item quantity="other">%1$d h</item>
+    </plurals>
+    <!-- Hours and minutes, short: "1 h 20 min". %1$d is the hours, %2$d the minutes. Use the same short forms as above. -->
+    <string name="time_span_h_min">%1$d h %2$d min</string>
+    <!-- How soon something starts: %1$s is a stretch of time ("25 min", "1 h 20 min"). -->
+    <string name="time_in">in %1$s</string>
+
+    <!-- ===== Calendar words shared by Glance, Up next, Today, Week, Month and Work day ===== -->
+
+    <!-- Headline in the middle of a calendar screen until Desk may read the calendars. Large and bold, wraps onto two lines. -->
+    <string name="cal_not_allowed_title">Calendar not allowed</string>
+    <!-- Under the headline above; tapping it asks for the permission. Wraps onto two or three lines. -->
+    <string name="cal_not_allowed_line">Tap here to let Desk read your calendars</string>
+    <!-- The same message in a small corner of Glance and Month (about 15 letters a line, wraps). Tapping it asks. -->
+    <string name="cal_not_allowed_short">Calendar not allowed. Tap here to let Desk read it.</string>
+    <!-- In place of the next event on Glance and Month when there's nothing on for six weeks. About 22 letters. -->
+    <string name="cal_nothing_coming_up">Nothing coming up</string>
+    <!-- An event with no name in the phone's calendar. -->
+    <string name="cal_no_title">(No title)</string>
+    <!-- In Settings, heading the calendars kept on the phone itself rather than synced from an account. -->
+    <string name="cal_on_this_phone">On this phone</string>
+    <!-- When an all-day event is, over its name: %1$s is a day ("Today", "Thursday", "Sat, Nov 22"). About 22 letters. -->
+    <string name="cal_when_all_day">%1$s · All day</string>
+    <!-- When an event that's on now ends, over its name: %1$s is a time ("3:30 PM") or a weekday and time. About 22 letters. -->
+    <string name="cal_when_now_until">Now · until %1$s</string>
+    <!-- When an event later today starts, over its name: %1$s is how soon ("25 min", "1 h 20 min"), %2$s the time. About 22 letters. -->
+    <string name="cal_when_in">In %1$s · %2$s</string>
+    <!-- When an event starts, over its name: %1$s is a day ("Tomorrow", "Thursday", "Sat, Nov 22"), %2$s the time. About 22 letters. -->
+    <string name="cal_when_day_time">%1$s · %2$s</string>
+    <!-- A day and a time together, short: %1$s is a short weekday or date ("Thu", "Nov 22"), %2$s a time ("9 AM"). -->
+    <string name="cal_day_time">%1$s %2$s</string>
+    <!-- Over a later event in a short list: an all-day event today. About 14 letters. -->
+    <string name="cal_short_today">Today</string>
+    <!-- Over a later event in a short list: an all-day event tomorrow. About 14 letters. -->
+    <string name="cal_short_tomorrow">Tomorrow</string>
+    <!-- Over a later event in a short list: tomorrow at %1$s, a time ("9 AM"). About 18 letters. -->
+    <string name="cal_short_tomorrow_at">Tomorrow %1$s</string>
+    <!-- Over a later event in a short list: it's on now. About 14 letters. -->
+    <string name="cal_short_now">Now</string>
+    <!-- Read out by a screen reader after a screen's name. -->
+    <string name="cal_said_not_allowed">Calendar not allowed. Tap to allow.</string>
+    <!-- Read out by a screen reader after a screen's name. -->
+    <string name="cal_said_not_allowed_short">Calendar not allowed.</string>
+    <!-- Read out by a screen reader when there's nothing on for six weeks. -->
+    <string name="cal_said_nothing">Nothing coming up.</string>
+    <!-- Read out by a screen reader for one event: %1$s is when, %2$s its name. -->
+    <string name="cal_said_event">%1$s: %2$s</string>
+    <!-- Read out by a screen reader for one event in a list: %1$s is when, %2$s its name. -->
+    <string name="cal_said_item">%1$s, %2$s</string>
+
+    <!-- ===== Up next: the next event, large ===== -->
+
+    <!-- Headline in the middle of Up next when there's nothing on. Large and bold, wraps onto two lines. -->
+    <string name="upnext_empty_title">Nothing coming up</string>
+    <!-- Under the headline above. Wraps onto two or three lines. -->
+    <string name="upnext_empty_line">Your calendars are clear for the next six weeks</string>
+    <!-- Bold label before today's all-day events, in a line of their names. About 10 letters. -->
+    <string name="upnext_all_day">All day</string>
+    <!-- Read out by a screen reader: %1$s is today's all-day events' names. -->
+    <string name="upnext_said_all_day">All day: %1$s.</string>
+    <!-- Read out by a screen reader: %1$s is when, %2$s the event's name, %3$s where it is. -->
+    <string name="upnext_said_event_at">%1$s: %2$s, at %3$s</string>
+
+    <!-- ===== Today: today's events in a list ===== -->
+
+    <!-- In the narrow time column, for an all-day event. About 9 letters. -->
+    <string name="today_all_day">All day</string>
+    <!-- In the narrow time column, for an event that began on an earlier day: %1$s is when it ends ("3 PM"). About 9 letters. -->
+    <string name="today_until">Until %1$s</string>
+    <!-- Bottom right, when more events are on than fit: "+3 more". About 10 letters. -->
+    <plurals name="today_more">
+        <item quantity="one">+%1$d more</item>
+        <item quantity="other">+%1$d more</item>
+    </plurals>
+    <!-- Headline in the middle of Today when nothing is on. Large and bold. -->
+    <string name="today_empty_title">Nothing today</string>
+    <!-- Under the headline above: %1$s is tomorrow's first event ("9 AM · Church"). Wraps. -->
+    <string name="today_empty_tomorrow">Tomorrow: %1$s</string>
+    <!-- Under the headline above, when tomorrow is empty too. -->
+    <string name="today_empty_none">Nothing tomorrow either</string>
+    <!-- Tomorrow's first event, when it's all day: %1$s is its name. -->
+    <string name="today_next_all_day">All day · %1$s</string>
+    <!-- Tomorrow's first event: %1$s is its time, %2$s its name. -->
+    <string name="today_next_at">%1$s · %2$s</string>
+    <!-- Bold label along the bottom before tomorrow's first event, once today's are all over. About 10 letters. -->
+    <string name="today_tomorrow_label">Tomorrow</string>
+    <!-- Read out by a screen reader when nothing is on today. -->
+    <string name="today_said_empty">Nothing today.</string>
+    <!-- Read out by a screen reader: %1$s is tomorrow's first event. -->
+    <string name="today_said_tomorrow">Tomorrow: %1$s</string>
+    <!-- Read out by a screen reader for an event that's over: %1$s is when, %2$s its name. -->
+    <string name="today_said_done">%1$s, %2$s, done</string>
+
+    <!-- ===== Week: the next seven days ===== -->
+
+    <!-- Under a day's events when more are on than fit: "+3 more". About 10 letters. -->
+    <plurals name="week_more">
+        <item quantity="one">+%1$d more</item>
+        <item quantity="other">+%1$d more</item>
+    </plurals>
+    <!-- Read out by a screen reader: %1$s is the week's days ("Nov 8–14"). -->
+    <string name="week_said">Week, %1$s.</string>
+    <!-- Read out by a screen reader for one day: %1$s is the short weekday, %2$d the date, %3$s its events or "nothing". -->
+    <string name="week_said_day">%1$s %2$d: %3$s</string>
+    <!-- Read out by a screen reader for a day with no events. -->
+    <string name="week_said_nothing">nothing</string>
+
+    <!-- ===== Month ===== -->
+
+    <!-- Read out by a screen reader: %1$s is the month, %2$s the year, %3$s today's date ("Sunday, November 8"). -->
+    <string name="month_said">%1$s %2$s. Today is %3$s.</string>
+    <!-- Read out by a screen reader before the coming events: %1$s is the list. -->
+    <string name="month_said_next">Next: %1$s</string>
+
+    <!-- ===== Work day: the working day in blocks of time ===== -->
+
+    <!-- Bold, top left, before the day starts: %1$s is the start time. Shares a line with the number of blocks; about 18 letters. -->
+    <string name="workday_starts_at">Starts at %1$s</string>
+    <!-- Top right, before the day starts: how many blocks the day has. About 10 letters. -->
+    <plurals name="workday_blocks">
+        <item quantity="one">%1$d block</item>
+        <item quantity="other">%1$d blocks</item>
+    </plurals>
+    <!-- Bold, top left, once the day is over; also the big title of the one-task view then. About 18 letters. -->
+    <string name="workday_done">Work day done</string>
+    <!-- Top right, once the day is over: every block done, "8 of 8". -->
+    <string name="workday_all_of">%1$d of %2$d</string>
+    <!-- Bold, top left, during the day: %1$s is the blocks done ("1 done"), %2$s the blocks left ("7 to go"). About 18 letters. -->
+    <string name="workday_progress">%1$s · %2$s</string>
+    <!-- Part of the line above: how many blocks are done. -->
+    <plurals name="workday_done_count">
+        <item quantity="one">%1$d done</item>
+        <item quantity="other">%1$d done</item>
+    </plurals>
+    <!-- Part of the line above: how many blocks are left. -->
+    <plurals name="workday_to_go_count">
+        <item quantity="one">%1$d to go</item>
+        <item quantity="other">%1$d to go</item>
+    </plurals>
+    <!-- Top right, during the day: %1$s is when it ends. About 14 letters. -->
+    <string name="workday_ends_at">Ends at %1$s</string>
+    <!-- In the block that's on now, and large in the one-task view: %1$s is how long is left ("1 h 20 min"). About 14 letters in a block. -->
+    <string name="workday_left">%1$s left</string>
+    <!-- An event starting partway through a block: %1$s is its time ("9:30"), %2$s its name. -->
+    <string name="workday_block_at">%1$s %2$s</string>
+    <!-- Bold label before today's all-day events. About 10 letters. -->
+    <string name="workday_all_day">All day</string>
+    <!-- One-task view, over the first task before work starts. About 16 letters. -->
+    <string name="workday_focus_first">First</string>
+    <!-- One-task view, over the task on now. About 16 letters. -->
+    <string name="workday_focus_now">Now</string>
+    <!-- One-task view, the big title before work starts when no task is set: the working day itself. -->
+    <string name="workday_focus_day">Work day</string>
+    <!-- One-task view, the big title between tasks. -->
+    <string name="workday_free_time">Free time</string>
+    <!-- One-task view, large, before work starts: %1$s is how soon ("1 h 20 min"). About 16 letters. -->
+    <string name="workday_starts_in">Starts in %1$s</string>
+    <!-- One-task view, the task after this one: %1$s is its time, %2$s its name. -->
+    <string name="workday_next_item">%1$s · %2$s</string>
+    <!-- One-task view, bold label in the box with the next task. About 8 letters. -->
+    <string name="workday_next_label">Next</string>
+    <!-- Read out by a screen reader in the one-task view: %1$s is "Now" or "First", %2$s the task, %3$s its times. -->
+    <string name="workday_said_focus">%1$s %2$s, %3$s.</string>
+    <!-- Read out by a screen reader: %1$s is the next task. -->
+    <string name="workday_said_next">Next: %1$s.</string>
+    <!-- Read out by a screen reader for a block with nothing in it. -->
+    <string name="workday_said_free">free</string>
+    <!-- Read out by a screen reader for a block still to come: %1$s is its time, %2$s what's in it. -->
+    <string name="workday_said_block">%1$s: %2$s</string>
+    <!-- Read out by a screen reader for a block that's over: %1$s is its time, %2$s what's in it. -->
+    <string name="workday_said_block_done">%1$s: %2$s, done</string>
+    <!-- Read out by a screen reader for the block on now: %1$s is its time, %2$s what's in it, %3$s how long is left. -->
+    <string name="workday_said_block_now">%1$s: %2$s, now, %3$s</string>
+
+    <!-- ===== Dial: the clock face with the day in a small window at three ===== -->
+
+    <!-- The small window on the dial: %1$s is the short weekday ("Sat"), %2$d the date. Keep it very short. -->
+    <string name="dial_window">%1$s %2$d</string>
+
+    <!-- ===== World clocks ===== -->
+
+    <!-- Under a city's time: its day is the same as here. About 10 letters (shares the line with the hours ahead). -->
+    <string name="world_today">Today</string>
+    <!-- Under a city's time: it's already tomorrow there. About 10 letters (shares the line with the hours ahead). -->
+    <string name="world_tomorrow">Tomorrow</string>
+    <!-- Under a city's time: it's still yesterday there. About 10 letters (shares the line with the hours ahead). -->
+    <string name="world_yesterday">Yesterday</string>
+    <!-- Under a city's time: %1$s is the day word above, %2$s how far ahead or behind it is ("+6 h", "−5:30"). About 16 letters. -->
+    <string name="world_note">%1$s · %2$s</string>
+    <!-- Whole hours ahead or behind: %1$s is the number with its sign ("+6", "−5"). Short. -->
+    <string name="world_offset_hours">%1$s h</string>
+    <!-- Headline in the middle of World clocks when no city is set. -->
+    <string name="world_empty_title">No cities</string>
+    <!-- Under the headline above. -->
+    <string name="world_empty_line">Add some in Settings</string>
+
+    <!-- ===== Year: the year as dots ===== -->
+
+    <!-- Bold, top right, beside the year: days left this year. About 18 letters. -->
+    <plurals name="year_left">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+    <!-- Under the line above: how much of the year has gone. %1$d is a percentage; "%%" is the percent sign. About 18 letters. -->
+    <string name="year_gone">%1$d%% gone</string>
+    <!-- Read out by a screen reader: %1$d is the year, %2$s the days left, %3$s the share gone. -->
+    <string name="year_said">%1$d: %2$s, %3$s.</string>
+    <!-- Read out by a screen reader: the days left this year. -->
+    <plurals name="year_said_left">
+        <item quantity="one">%1$d day left</item>
+        <item quantity="other">%1$d days left</item>
+    </plurals>
+    <!-- Read out by a screen reader: %1$d is the percentage of the year gone. -->
+    <plurals name="year_said_gone">
+        <item quantity="one">%1$d percent gone</item>
+        <item quantity="other">%1$d percent gone</item>
+    </plurals>
+
+    <!-- ===== Countdown: days to go to one date ===== -->
+
+    <!-- In place of the very large figures on the day itself. Short: it's set as large as it fits. -->
+    <string name="countdown_today">Today</string>
+    <!-- Under the very large number of days (the number isn't part of this text). About 20 letters. -->
+    <plurals name="countdown_to_go">
+        <item quantity="one">day to go</item>
+        <item quantity="other">days to go</item>
+    </plurals>
+    <!-- Under the very large number of days since the date passed (the number isn't part of this text). About 20 letters. -->
+    <plurals name="countdown_ago">
+        <item quantity="one">day ago</item>
+        <item quantity="other">days ago</item>
+    </plurals>
+    <!-- Read out by a screen reader: %1$s is what's counted to ("Christmas"), %2$s its date, %3$s how far off it is. -->
+    <string name="countdown_said">%1$s, %2$s: %3$s</string>
+    <!-- Read out by a screen reader on the day itself. -->
+    <string name="countdown_said_today">today</string>
+    <!-- Read out by a screen reader: how many days to go. -->
+    <plurals name="countdown_said_to_go">
+        <item quantity="one">%1$d day to go</item>
+        <item quantity="other">%1$d days to go</item>
+    </plurals>
+    <!-- Read out by a screen reader: how many days ago the date was. -->
+    <plurals name="countdown_said_ago">
+        <item quantity="one">%1$d day ago</item>
+        <item quantity="other">%1$d days ago</item>
+    </plurals>
+
+    <!-- ===== Weather ===== -->
+
+    <!-- Weather now, in a word or two, under the temperature (Weather: about 22 letters; Glance: about 14). Daytime, no clouds. -->
+    <string name="weather_sunny">Sunny</string>
+    <!-- Weather now, as above. Night, no clouds. -->
+    <string name="weather_clear">Clear</string>
+    <!-- Weather now, as above. Daytime, a few clouds. -->
+    <string name="weather_mostly_sunny">Mostly sunny</string>
+    <!-- Weather now, as above. Night, a few clouds. -->
+    <string name="weather_mostly_clear">Mostly clear</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_partly_cloudy">Partly cloudy</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_cloudy">Cloudy</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_fog">Fog</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_drizzle">Drizzle</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_freezing_drizzle">Freezing drizzle</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_light_rain">Light rain</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_rain">Rain</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_heavy_rain">Heavy rain</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_freezing_rain">Freezing rain</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_light_snow">Light snow</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_snow">Snow</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_heavy_snow">Heavy snow</string>
+    <!-- Weather now, as above. Tiny grains of ice falling like snow. -->
+    <string name="weather_snow_grains">Snow grains</string>
+    <!-- Weather now, as above. Rain showers. -->
+    <string name="weather_showers">Showers</string>
+    <!-- Weather now, as above. Heavy rain showers. -->
+    <string name="weather_heavy_showers">Heavy showers</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_snow_showers">Snow showers</string>
+    <!-- Weather now, as above. -->
+    <string name="weather_thunderstorms">Thunderstorms</string>
+    <!-- Weather now, as above. Thunderstorms with hail. -->
+    <string name="weather_storms_hail">Storms with hail</string>
+    <!-- Under the weather words: %1$s is a temperature ("48°"). Shares a line with today's high and low. -->
+    <string name="weather_feels_like">Feels like %1$s</string>
+    <!-- Today's highest and lowest temperatures: %1$s and %2$s are temperatures ("61°", "45°"). -->
+    <string name="weather_high_low">High %1$s · Low %2$s</string>
+    <!-- The same, as short as it can be, on Glance: "H 61° · L 45°". About 14 letters. -->
+    <string name="glance_high_low">H %1$s · L %2$s</string>
+    <!-- Bold, in the list of coming days, for tomorrow (the others are short weekdays). About 9 letters. -->
+    <string name="weather_tomorrow">Tomorrow</string>
+    <!-- In the list of coming days, the chance of rain: %1$d is a percentage; "%%" is the percent sign. -->
+    <string name="weather_rain_chance">%1$d%%</string>
+    <!-- Small, bottom right, when the forecast is a few hours old: %1$s is when it came ("3 PM"). -->
+    <string name="weather_from">From %1$s</string>
+    <!-- The same, when it came on another day: %1$s is the short weekday, %2$s the time. -->
+    <string name="weather_from_day">From %1$s %2$s</string>
+    <!-- Headline in the middle of Weather until a town is chosen. Large and bold. -->
+    <string name="weather_no_place_title">Needs setup</string>
+    <!-- Under the headline above; tapping it opens the town search. -->
+    <string name="weather_no_place_line">Tap here to choose your town</string>
+    <!-- Headline in the middle of Weather before the first forecast has come. Large and bold. -->
+    <string name="weather_waiting_title">No weather yet</string>
+    <!-- Under the headline above. -->
+    <string name="weather_waiting_line">It comes when the phone is online</string>
+    <!-- Read out by a screen reader until a town is chosen. -->
+    <string name="weather_said_no_place">Weather. Needs setup: tap to choose your town.</string>
+    <!-- Read out by a screen reader before the first forecast: %1$s is the town. -->
+    <string name="weather_said_waiting">Weather for %1$s. No weather yet.</string>
+    <!-- Read out by a screen reader: %1$s is the town, %2$s the temperature, %3$s the weather words. -->
+    <string name="weather_said">Weather for %1$s: %2$s, %3$s.</string>
+
+    <!-- ===== Moon ===== -->
+
+    <!-- The moon's phase: large under the moon on Moon (about 20 letters), and on Glance (about 16). Also in the list of coming phases. -->
+    <string name="moon_phase_new">New moon</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_waxing_crescent">Waxing crescent</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_first_quarter">First quarter</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_waxing_gibbous">Waxing gibbous</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_full">Full moon</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_waning_gibbous">Waning gibbous</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_last_quarter">Last quarter</string>
+    <!-- The moon's phase, as above. -->
+    <string name="moon_phase_waning_crescent">Waning crescent</string>
+    <!-- Under the phase on Moon and Glance: how much of the moon is lit. %1$d is a percentage; "%%" is the percent sign. -->
+    <string name="moon_lit">%1$d%% lit</string>
+    <!-- Read out by a screen reader: %1$s is the phase, %2$d the percentage lit. -->
+    <plurals name="moon_said_lit">
+        <item quantity="one">%1$s, %2$d percent lit.</item>
+        <item quantity="other">%1$s, %2$d percent lit.</item>
+    </plurals>
+    <!-- Read out by a screen reader: %1$s is the time of sunrise, %2$s of sunset. -->
+    <string name="moon_said_sun">Sunrise %1$s, sunset %2$s.</string>
+
+    <!-- ===== Verse ===== -->
+
+    <!-- In the middle of Verse when there's no verse for today. -->
+    <string name="verse_none">No verse today</string>
+    <!-- Read out by a screen reader when there's no verse for today. -->
+    <string name="verse_said_none">No verse today.</string>
+
+    <!-- ===== Photo ===== -->
+
+    <!-- Headline in the middle of Photo until Desk may read the photos. Large and bold. -->
+    <string name="photo_not_allowed_title">Photos not allowed</string>
+    <!-- Under the headline above; tapping it asks for the permission. -->
+    <string name="photo_not_allowed_line">Tap here to let Desk show your photos</string>
+    <!-- Headline in the middle of Photo when the chosen folder has no photos. Large and bold. -->
+    <string name="photo_empty_title">No photos here</string>
+    <!-- Under the headline above; tapping it opens the folder choice. -->
+    <string name="photo_empty_line">Tap here to choose a folder</string>
+    <!-- In Settings, a photo folder that has no name of its own. -->
+    <string name="photo_folder_unnamed">Photos</string>
+    <!-- Read out by a screen reader after the screen's name. -->
+    <string name="photo_said_not_allowed">Photos not allowed. Tap to allow.</string>
+    <!-- Read out by a screen reader after the screen's name. -->
+    <string name="photo_said_empty">No photos here. Tap to choose a folder.</string>
+    <!-- Read out by a screen reader for the photo, before the time and date. -->
+    <string name="photo_said">A photo.</string>
+
+    <!-- ===== The bars over the desk (shown after a tap) ===== -->
+
+    <!-- Read out by a screen reader for the ← at the top left. -->
+    <string name="bar_leave">Leave the desk</string>
+    <!-- Read out by a screen reader for the sliders at the top right. -->
+    <string name="bar_settings">Settings</string>
+    <!-- Read out by a screen reader for the ‹ key along the bottom. -->
+    <string name="bar_previous">Previous screen</string>
+    <!-- Read out by a screen reader for the › key along the bottom. -->
+    <string name="bar_next">Next screen</string>
+    <!-- Read out by a screen reader for the dots along the bottom: %1$d is the screen showing, %2$d how many there are. -->
+    <string name="bar_screen_of">Screen %1$d of %2$d</string>
+</resources>

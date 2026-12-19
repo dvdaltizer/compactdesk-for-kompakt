@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The desk's own actions for screen readers. -->
+    <item name="desk_next" type="id" />
+    <item name="desk_previous" type="id" />
+    <item name="desk_settings" type="id" />
+</resources>

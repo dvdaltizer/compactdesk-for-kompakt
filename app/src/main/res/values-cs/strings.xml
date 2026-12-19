@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Czech. Formal "vy" in sentences, buttons as infinitives ("Uložit", "Povolit"), as Mudita's own software.
+  The About, coffee and credits words (with Luke 11:9 from the Bible kralická) are shared with CompactClock word for word.
+  "Měsíc" is both the month and the Moon in Czech, so the Moon's screen is "Fáze Měsíce".
+-->
+<resources>
+    <!-- The screens' names, in Settings and on the desk's top bar. -->
+    <string name="face_glance">Přehled</string>
+    <string name="face_bigtime">Velké hodiny</string>
+    <string name="face_dial">Ciferník</string>
+    <string name="face_dotdial">Tečkový ciferník</string>
+    <string name="face_words">Čas slovy</string>
+    <string name="face_flip">Překlápěcí hodiny</string>
+    <string name="face_dots">Tečky</string>
+    <string name="face_world">Světový čas</string>
+    <string name="face_upnext">Další událost</string>
+    <string name="face_today">Dnes</string>
+    <string name="face_workday">Pracovní den</string>
+    <string name="face_week">Týden</string>
+    <string name="face_month">Měsíc</string>
+    <string name="face_year">Rok</string>
+    <string name="face_countdown">Odpočet</string>
+    <string name="face_weather">Počasí</string>
+    <string name="face_moon">Fáze Měsíce</string>
+    <string name="face_verse">Verš</string>
+    <string name="face_photo">Fotka</string>
+
+    <!-- The headings the screens are listed under in Settings. -->
+    <string name="group_clocks">Hodiny</string>
+    <string name="group_calendar">Kalendář</string>
+    <string name="group_days">Počítání dnů</string>
+    <string name="group_sky">Počasí a obloha</string>
+    <string name="group_pictures">Slova a obrázky</string>
+
+    <string name="page_previous">Předchozí stránka</string>
+    <string name="page_next">Další stránka</string>
+
+    <string name="back">Zpět</string>
+    <string name="stop_choosing">Ukončit výběr</string>
+    <string name="close">Zavřít</string>
+    <string name="desk_next">Další obrazovka</string>
+    <string name="desk_previous">Předchozí obrazovka</string>
+    <string name="settings">Nastavení</string>
+
+    <string name="save">Uložit</string>
+    <string name="allow">Povolit</string>
+
+    <!-- Settings' first screen. -->
+    <string name="screens">Obrazovky</string>
+    <string name="screens_on_of">Zapnuto %1$d z %2$d</string>
+    <string name="screen_on">Zapnuto</string>
+    <string name="screen_off">Vypnuto</string>
+    <string name="turning">Otočení</string>
+    <string name="turning_upright">Na výšku</string>
+    <string name="turning_cord_left">Na šířku, kabel vlevo</string>
+    <string name="turning_cord_right">Na šířku, kabel vpravo</string>
+    <string name="turning_upside_down">Vzhůru nohama</string>
+    <string name="turning_cord_left_short">Kabel vlevo</string>
+    <string name="turning_cord_right_short">Kabel vpravo</string>
+    <string name="cycle">Střídat obrazovky</string>
+    <string name="cycle_never">Nikdy</string>
+    <string name="cycle_5">Každých 5 minut</string>
+    <string name="cycle_15">Každých 15 minut</string>
+    <string name="cycle_30">Každých 30 minut</string>
+    <string name="cycle_60">Každou hodinu</string>
+    <string name="cycle_5_short">5 min</string>
+    <string name="cycle_15_short">15 min</string>
+    <string name="cycle_30_short">30 min</string>
+    <string name="cycle_60_short">Každou hodinu</string>
+    <string name="stay_on">Nevypínat displej</string>
+    <string name="stay_on_always">Vždy</string>
+    <string name="stay_on_charging">Při nabíjení</string>
+    <string name="stay_on_charging_short">Při nabíjení</string>
+    <string name="stay_on_note">Když telefon není na nabíječce, uspí se po obvyklé době.</string>
+    <string name="town">Město</string>
+    <string name="not_set">Nenastaveno</string>
+    <string name="calendars">Kalendáře</string>
+    <string name="not_allowed">Nepovoleno</string>
+    <string name="calendars_all">Všechny</string>
+    <string name="calendars_some">Některé</string>
+    <string name="calendars_some_of">%1$d z %2$d</string>
+    <string name="about">O aplikaci</string>
+
+    <!-- One screen's page in Settings. -->
+    <string name="face_show">Zobrazit</string>
+    <string name="face_preview">Náhled: %1$s</string>
+    <string name="face_upright">Na výšku</string>
+    <string name="face_sideways">Na šířku</string>
+    <string name="face_show_on_desk">Zobrazovat na stole</string>
+    <string name="world_add">Přidat město</string>
+    <string name="world_city_hint">Hledat město</string>
+    <string name="world_remove">Odebrat</string>
+    <string name="world_remove_title">Odebrat město %1$s?</string>
+    <string name="countdown_name">Název</string>
+    <string name="countdown_date">Datum</string>
+    <string name="countdown_name_hint">Co odpočítáváte</string>
+    <string name="countdown_christmas">Vánoce</string>
+    <string name="countdown_next_christmas">Nejbližší Vánoce</string>
+    <string name="countdown_month">Měsíc</string>
+    <string name="countdown_day">Den</string>
+    <string name="countdown_year">Rok</string>
+    <!-- Měsíc, den and rok are all masculine, so one form fits all three. -->
+    <string name="step_earlier">Předchozí %1$s</string>
+    <string name="step_later">Následující %1$s</string>
+    <string name="temperature">Teplota</string>
+    <string name="temperature_f">Fahrenheit, °F</string>
+    <string name="temperature_c">Celsius, °C</string>
+    <string name="work_focus">Jeden úkol najednou</string>
+    <string name="work_start">Začátek dne</string>
+    <string name="work_end">Konec dne</string>
+    <string name="work_blocks">Bloky</string>
+    <string name="work_block_30">Půl hodiny</string>
+    <string name="work_block_60">Hodina</string>
+    <string name="work_block_90">Hodina a půl</string>
+    <string name="work_block_120">Dvě hodiny</string>
+    <string name="work_block_30_short">Půl hodiny</string>
+    <string name="work_block_60_short">Hodina</string>
+    <string name="work_block_90_short">Hodina a půl</string>
+    <string name="work_block_120_short">2 hodiny</string>
+    <string name="verse_translation">Překlad</string>
+    <string name="photo_folder">Složka</string>
+    <string name="photo_all">Všechny fotky</string>
+    <string name="photo_every">Střídat fotky</string>
+    <string name="photo_every_15">Každých 15 minut</string>
+    <string name="photo_every_60">Každou hodinu</string>
+    <string name="photo_every_180">Každé 3 hodiny</string>
+    <string name="photo_every_day">Každý den</string>
+    <string name="photo_every_15_short">15 min</string>
+    <string name="photo_every_60_short">Každou hodinu</string>
+    <string name="photo_every_180_short">3 hodiny</string>
+    <string name="photo_every_day_short">Každý den</string>
+    <string name="photo_fill">Vyplnit obrazovku</string>
+    <string name="photo_time">Čas pod fotkou</string>
+    <plurals name="photos">
+        <item quantity="one">%1$d fotka</item>
+        <item quantity="few">%1$d fotky</item>
+        <item quantity="many">%1$d fotky</item>
+        <item quantity="other">%1$d fotek</item>
+    </plurals>
+    <string name="photo_none">Zatím žádné fotky</string>
+    <string name="photo_none_line">Zde se zobrazí fotky, které v tomto telefonu pořídíte nebo uložíte.</string>
+
+    <!-- Choosing the town. -->
+    <string name="town_hint">Město nebo obec</string>
+    <string name="town_looking">Hledá se…</string>
+    <string name="town_offline">Bez připojení. Zapněte internet a zkuste to znovu.</string>
+    <string name="town_none">Žádné město nenalezeno</string>
+    <string name="town_note">Pro počasí a časy východu a západu slunce. Službě Open-Meteo se odesílá jen poloha města.</string>
+
+    <!-- Choosing which calendars show. -->
+    <string name="calendar_shown">Zobrazeno</string>
+    <string name="calendar_hidden">Skryto</string>
+    <string name="calendars_not_allowed">Kalendář není povolen</string>
+    <string name="calendars_only_reads">Desk vaše kalendáře jen čte. Nikdy je nemění.</string>
+    <string name="calendars_none">Zatím žádné kalendáře</string>
+    <string name="calendars_none_line">Do tohoto telefonu je může přidat CompactCalendar nebo DAVx⁵.</string>
+
+    <!-- About. -->
+    <string name="about_app">Aplikace</string>
+    <string name="about_version">Verze</string>
+    <string name="about_made_by">Autor</string>
+    <string name="about_questions">Dotazy</string>
+    <string name="about_privacy">Soukromí</string>
+    <string name="about_privacy_value">Žádné účty, žádné reklamy, žádné sledování. Desk se připojuje k internetu jen kvůli počasí ve vašem městě.</string>
+    <string name="doc_privacy">Zásady ochrany soukromí</string>
+    <string name="doc_privacy_title">Soukromí</string>
+    <string name="doc_terms">Podmínky použití</string>
+    <string name="doc_terms_title">Podmínky použití</string>
+    <string name="doc_licences">Licence open source</string>
+    <string name="doc_licences_title">Licence</string>
+    <string name="doc_in_english">Tento dokument je v angličtině.</string>
+
+    <!-- Buy me a coffee. -->
+    <string name="coffee">Kupte mi kávu</string>
+    <string name="coffee_why">%1$s je zdarma, bez reklam a sledování. Pokud vám trochu zpříjemňuje dny, můžete mi koupit kávu.</string>
+    <string name="coffee_code">Kód, který otevře %1$s</string>
+    <string name="coffee_scan">Naskenujte jej jiným telefonem</string>
+
+    <!-- The credits. -->
+    <string name="credits_made_with_love">S láskou pro Mudita Kompakt vytvořil</string>
+    <string name="credits_by">David Altizer</string>
+    <string name="credits_verse">„Hledejte, a naleznete,\ntlucte, a budeť vám\notevříno.“</string>
+    <string name="credits_verse_reference">Lukáš 11,9</string>
+</resources>
